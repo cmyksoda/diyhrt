@@ -1,6 +1,6 @@
 {
   "source": "https://valerie.vg/",
-  "captured": "2026-11-23",
+  "captured": "2026-11-30",
   "pages": {
     "https://valerie.vg/": "/valerie.vg/",
     "https://valerie.vg/about": "/valerie.vg/about/",
@@ -550,32 +550,8 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/pawsnax-progesterone-spray": {
-      "path": "/valerie.vg/meds/products/pawsnax-progesterone-spray/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
-    "https://valerie.vg/meds/products/serapharma-estradiol-enanthate": {
-      "path": "/valerie.vg/meds/products/serapharma-estradiol-enanthate/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
-    "https://valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-10ml": {
-      "path": "/valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-10ml/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
-    "https://valerie.vg/meds/products/cyproterone-siterone-50mg-x50": {
-      "path": "/valerie.vg/meds/products/cyproterone-siterone-50mg-x50/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
-    "https://valerie.vg/meds/products/finasteride-finalo-1mg-x10": {
-      "path": "/valerie.vg/meds/products/finasteride-finalo-1mg-x10/",
+    "https://valerie.vg/meds/products/astrovials-estradiol-enanthate": {
+      "path": "/valerie.vg/meds/products/astrovials-estradiol-enanthate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -592,8 +568,14 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/pawsnax-estradiol-spray": {
-      "path": "/valerie.vg/meds/products/pawsnax-estradiol-spray/",
+    "https://valerie.vg/meds/products/calyx-labs-estradiol-undecylate": {
+      "path": "/valerie.vg/meds/products/calyx-labs-estradiol-undecylate/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/cyproterone-siterone-50mg-x50": {
+      "path": "/valerie.vg/meds/products/cyproterone-siterone-50mg-x50/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4108,14 +4090,14 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/halcyon-estradiol-cypionate": {
-      "path": "/valerie.vg/meds/products/halcyon-estradiol-cypionate/",
+    "https://valerie.vg/meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml": {
+      "path": "/valerie.vg/meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml": {
-      "path": "/valerie.vg/meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml/",
+    "https://valerie.vg/meds/products/halcyon-estradiol-cypionate": {
+      "path": "/valerie.vg/meds/products/halcyon-estradiol-cypionate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4126,20 +4108,20 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/felicitas-estradiol-enanthate": {
-      "path": "/valerie.vg/meds/products/felicitas-estradiol-enanthate/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
     "https://valerie.vg/meds/products/felicitas-estradiol-enanthate-in-grapeseed-oil": {
       "path": "/valerie.vg/meds/products/felicitas-estradiol-enanthate-in-grapeseed-oil/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/astrovials-estradiol-enanthate": {
-      "path": "/valerie.vg/meds/products/astrovials-estradiol-enanthate/",
+    "https://valerie.vg/meds/products/felicitas-estradiol-enanthate": {
+      "path": "/valerie.vg/meds/products/felicitas-estradiol-enanthate/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-10ml": {
+      "path": "/valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-10ml/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4156,14 +4138,20 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/symphony-labs-estradiol-enanthate": {
-      "path": "/valerie.vg/meds/products/symphony-labs-estradiol-enanthate/",
+    "https://valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-5ml": {
+      "path": "/valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-5ml/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-5ml": {
-      "path": "/valerie.vg/meds/products/proleta-hrt-estradiol-enanthate-5ml/",
+    "https://valerie.vg/meds/products/serapharma-estradiol-enanthate": {
+      "path": "/valerie.vg/meds/products/serapharma-estradiol-enanthate/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/hera-hrt-estradiol-enanthate": {
+      "path": "/valerie.vg/meds/products/hera-hrt-estradiol-enanthate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4174,8 +4162,8 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/hera-hrt-estradiol-enanthate": {
-      "path": "/valerie.vg/meds/products/hera-hrt-estradiol-enanthate/",
+    "https://valerie.vg/meds/products/symphony-labs-estradiol-enanthate": {
+      "path": "/valerie.vg/meds/products/symphony-labs-estradiol-enanthate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4228,20 +4216,14 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/serapharma-estradiol-undecylate": {
-      "path": "/valerie.vg/meds/products/serapharma-estradiol-undecylate/",
-      "status": 200,
-      "type": "text/html; charset=utf-8",
-      "location": null
-    },
     "https://valerie.vg/meds/products/hera-hrt-estradiol-undecylate": {
       "path": "/valerie.vg/meds/products/hera-hrt-estradiol-undecylate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://valerie.vg/meds/products/calyx-labs-estradiol-undecylate": {
-      "path": "/valerie.vg/meds/products/calyx-labs-estradiol-undecylate/",
+    "https://valerie.vg/meds/products/serapharma-estradiol-undecylate": {
+      "path": "/valerie.vg/meds/products/serapharma-estradiol-undecylate/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4314,6 +4296,12 @@
     },
     "https://valerie.vg/meds/products/sandrena-gel-sachets-x28": {
       "path": "/valerie.vg/meds/products/sandrena-gel-sachets-x28/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/pawsnax-estradiol-spray": {
+      "path": "/valerie.vg/meds/products/pawsnax-estradiol-spray/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4452,6 +4440,12 @@
     },
     "https://valerie.vg/meds/products/finasteride-finalo-1mg-x100": {
       "path": "/valerie.vg/meds/products/finasteride-finalo-1mg-x100/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/finasteride-finalo-1mg-x10": {
+      "path": "/valerie.vg/meds/products/finasteride-finalo-1mg-x10/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -4686,6 +4680,12 @@
     },
     "https://valerie.vg/meds/products/progesterone-progestan-200mg-x30": {
       "path": "/valerie.vg/meds/products/progesterone-progestan-200mg-x30/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null
+    },
+    "https://valerie.vg/meds/products/pawsnax-progesterone-spray": {
+      "path": "/valerie.vg/meds/products/pawsnax-progesterone-spray/",
       "status": 200,
       "type": "text/html; charset=utf-8",
       "location": null
@@ -5140,10 +5140,10 @@
       "type": "application/pdf",
       "location": null
     },
-    "https://valerie.vg/media/images/products/swSgl151.jpg": {
-      "path": "/valerie.vg/media/images/products/swSgl151.jpg",
+    "https://valerie.vg/media/astrovialsEEn.png": {
+      "path": "/valerie.vg/media/astrovialsEEn.png",
       "status": 200,
-      "type": "image/jpeg",
+      "type": "image/png",
       "location": null
     },
     "https://valerie.vg/static/js/chart.umd.dab9bbcbdda3.js": {
@@ -5158,30 +5158,6 @@
       "type": "text/javascript",
       "location": null
     },
-    "https://valerie.vg/media/images/products/qTDCICT4.jpg": {
-      "path": "/valerie.vg/media/images/products/qTDCICT4.jpg",
-      "status": 200,
-      "type": "image/jpeg",
-      "location": null
-    },
-    "https://valerie.vg/media/images/products/FQQEWx2r.png": {
-      "path": "/valerie.vg/media/images/products/FQQEWx2r.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
-    "https://valerie.vg/media/siterone-tablet-500x500.png": {
-      "path": "/valerie.vg/media/siterone-tablet-500x500.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
-    "https://valerie.vg/media/finalo-1-mg-38981-big.jpg": {
-      "path": "/valerie.vg/media/finalo-1-mg-38981-big.jpg",
-      "status": 200,
-      "type": "image/jpeg",
-      "location": null
-    },
     "https://valerie.vg/media/images/products/rbCcyZAA.jpeg": {
       "path": "/valerie.vg/media/images/products/rbCcyZAA.jpeg",
       "status": 200,
@@ -5194,10 +5170,16 @@
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/images/products/p9KOdGMR.jpg": {
-      "path": "/valerie.vg/media/images/products/p9KOdGMR.jpg",
+    "https://valerie.vg/media/images/products/vi25bjWI.jpeg": {
+      "path": "/valerie.vg/media/images/products/vi25bjWI.jpeg",
       "status": 200,
       "type": "image/jpeg",
+      "location": null
+    },
+    "https://valerie.vg/media/siterone-tablet-500x500.png": {
+      "path": "/valerie.vg/media/siterone-tablet-500x500.png",
+      "status": 200,
+      "type": "image/png",
       "location": null
     },
     "https://valerie.vg/media/5065cfe82217475dbf576da393670216.jpeg": {
@@ -5278,14 +5260,14 @@
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/images/products/eSUFrClw.jpg": {
-      "path": "/valerie.vg/media/images/products/eSUFrClw.jpg",
+    "https://valerie.vg/media/32870391fae9ca8f00f87e2b92b9c136_711x585.05142857142.jpg": {
+      "path": "/valerie.vg/media/32870391fae9ca8f00f87e2b92b9c136_711x585.05142857142.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/32870391fae9ca8f00f87e2b92b9c136_711x585.05142857142.jpg": {
-      "path": "/valerie.vg/media/32870391fae9ca8f00f87e2b92b9c136_711x585.05142857142.jpg",
+    "https://valerie.vg/media/images/products/eSUFrClw.jpg": {
+      "path": "/valerie.vg/media/images/products/eSUFrClw.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
@@ -5296,20 +5278,20 @@
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/vial-render3.jpg": {
-      "path": "/valerie.vg/media/vial-render3.jpg",
-      "status": 200,
-      "type": "image/jpeg",
-      "location": null
-    },
     "https://valerie.vg/media/images/products/2iwxJfT4.jpg": {
-      "path": "/valerie.vg/media/vial-render3.jpg",
+      "path": "/valerie.vg/media/images/products/2iwxJfT4.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/astrovialsEEn.png": {
-      "path": "/valerie.vg/media/astrovialsEEn.png",
+    "https://valerie.vg/media/vial-render3.jpg": {
+      "path": "/valerie.vg/media/images/products/2iwxJfT4.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
+    "https://valerie.vg/media/images/products/FQQEWx2r.png": {
+      "path": "/valerie.vg/media/images/products/FQQEWx2r.png",
       "status": 200,
       "type": "image/png",
       "location": null
@@ -5326,16 +5308,22 @@
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/images/products/IGHBBl9U.jpg": {
-      "path": "/valerie.vg/media/images/products/IGHBBl9U.jpg",
-      "status": 200,
-      "type": "image/jpeg",
-      "location": null
-    },
     "https://valerie.vg/media/images/products/bbkEpWEr.png": {
       "path": "/valerie.vg/media/images/products/bbkEpWEr.png",
       "status": 200,
       "type": "image/png",
+      "location": null
+    },
+    "https://valerie.vg/media/images/products/qTDCICT4.jpg": {
+      "path": "/valerie.vg/media/images/products/qTDCICT4.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
+    "https://valerie.vg/media/images/products/eGN1awpc.jpg": {
+      "path": "/valerie.vg/media/images/products/eGN1awpc.jpg",
+      "status": 200,
+      "type": "image/jpeg",
       "location": null
     },
     "https://valerie.vg/media/images/products/IQiJzENW.jpg": {
@@ -5344,8 +5332,8 @@
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/images/products/eGN1awpc.jpg": {
-      "path": "/valerie.vg/media/images/products/eGN1awpc.jpg",
+    "https://valerie.vg/media/images/products/IGHBBl9U.jpg": {
+      "path": "/valerie.vg/media/images/products/IGHBBl9U.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
@@ -5392,20 +5380,14 @@
       "type": "image/png",
       "location": null
     },
-    "https://valerie.vg/media/images/products/nsyL1Hup.jpg": {
-      "path": "/valerie.vg/media/images/products/nsyL1Hup.jpg",
-      "status": 200,
-      "type": "image/jpeg",
-      "location": null
-    },
     "https://valerie.vg/media/images/products/E9WCpmyA.jpg": {
       "path": "/valerie.vg/media/images/products/E9WCpmyA.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
     },
-    "https://valerie.vg/media/images/products/vi25bjWI.jpeg": {
-      "path": "/valerie.vg/media/images/products/vi25bjWI.jpeg",
+    "https://valerie.vg/media/images/products/nsyL1Hup.jpg": {
+      "path": "/valerie.vg/media/images/products/nsyL1Hup.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
@@ -5478,6 +5460,12 @@
     },
     "https://valerie.vg/media/new_project_-_2023-02-09t105337.768.jpg": {
       "path": "/valerie.vg/media/new_project_-_2023-02-09t105337.768.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
+    "https://valerie.vg/media/images/products/p9KOdGMR.jpg": {
+      "path": "/valerie.vg/media/images/products/p9KOdGMR.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
@@ -5616,6 +5604,12 @@
     },
     "https://valerie.vg/media/images/products/8r0O7fQg.jpeg": {
       "path": "/valerie.vg/media/images/products/8r0O7fQg.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
+    "https://valerie.vg/media/finalo-1-mg-38981-big.jpg": {
+      "path": "/valerie.vg/media/finalo-1-mg-38981-big.jpg",
       "status": 200,
       "type": "image/jpeg",
       "location": null
@@ -5848,6 +5842,12 @@
       "type": "image/png",
       "location": null
     },
+    "https://valerie.vg/media/images/products/swSgl151.jpg": {
+      "path": "/valerie.vg/media/images/products/swSgl151.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
     "https://valerie.vg/media/images/products/T42pXuns.jpg": {
       "path": "/valerie.vg/media/images/products/T42pXuns.jpg",
       "status": 200,
@@ -5866,6 +5866,12 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
+    "https://upload.wikimedia.org/wikipedia/commons/1/1d/Biosinthesis_of_steroid_hormones_%28simplified_version%29.jpg": {
+      "path": "/valerie.vg/_assets/ef784e517fd090434d96c829.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "location": null
+    },
     "https://upload.wikimedia.org/wikipedia/commons/1/13/Steroidogenesis.svg": {
       "path": "/valerie.vg/_assets/91ec53e53b4b0af75da1feee.svg",
       "status": 200,
@@ -5876,12 +5882,6 @@
       "path": "/valerie.vg/_assets/82cf9a7edef50558c7b1cf87.svg",
       "status": 200,
       "type": "image/svg+xml",
-      "location": null
-    },
-    "https://upload.wikimedia.org/wikipedia/commons/1/1d/Biosinthesis_of_steroid_hormones_%28simplified_version%29.jpg": {
-      "path": "/valerie.vg/_assets/ef784e517fd090434d96c829.jpg",
-      "status": 200,
-      "type": "image/jpeg",
       "location": null
     },
     "https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns/dist/chartjs-adapter-date-fns.bundle.min.js": {
@@ -5916,11 +5916,11 @@
     "_data/b5b4957916323173b4b4d3fd.png": "7ae7970f840aed600d0f8b6440df678084fb9407b687c84f753a077f389b92f8",
     "_data/cacdafdde5526cd392b44780.png": "6a988f93ffd5e5ac54ade7bb4d13d18dac8ab52c6fcfe18cf134fbc9525cde82",
     "_data/fadeab2e6995f84add3a3631.png": "d5e79a61f6f54deca32dbda02735a81023148ed33b1bd7a80423df3a5c6aaeeb",
-    "_mirror/resources.js": "166bdbe9f569963155ae4a8a0c953e02c11d5481dfb5f9c5173c2eaab0187e1a",
+    "_mirror/resources.js": "c8d2cfc25c4689cefbcf04cb1a998fbb04100447a6b5962f1035a2e190d32e6b",
     "_mirror/runtime.js": "4e6eb76f556ffa19aeb138868a3e8703fab0d7f9857902d445dc423a0f99bb4b",
     "about/index.html": "d975870f39b83dad6f7903c9651fd87abadd2d1c1b4c6d559cc8dce7809e4283",
     "data-privacy/index.html": "7438eb9b73d80f272610ced38f127b20cfde7ca68dda5a8cd875f98eba08c6b3",
-    "index.html": "8124c4eb92ae20420747c871f91a79dca6ef6d3b02ddfb0a2facf88bb8a1b869",
+    "index.html": "7beced383958d826e129f4ed03a7256c94bfbaa87c0aa3382fb09559ca188238",
     "media/0038103_progynova-2mg-84tb_550.jpeg": "ddad167c3fd9d680d53fc0b0cdc0570cb1ef27d595314435bc22edac93c0777c",
     "media/0038676_progynova-1mg-63tb.jpeg": "8903e42a45cc72c740a5e758fec80840160742912b563bbd81185dad2804e7c0",
     "media/00816813_4.png": "8ea458bdcdf756710a809b3440a4acee92d415a0bb9d4e9582a4692bfca9b0c0",
@@ -6004,6 +6004,7 @@
     "media/images/products/0rpZC3SJ.jpg": "bb60de9b9d56839de21fd47ddd8ed35c6c3b0265b4ad8ccc5f13c1cb08166057",
     "media/images/products/1wvr77MJ.jpeg": "5d4c2d560e7a6afcd93f8569d11af587dacab792888b626390206f8d24df6f47",
     "media/images/products/2cOuni2R.jpg": "4ad23610f236c697f2d624da3544c162c975ebc06e2b1964f1c843ab8c2c1d73",
+    "media/images/products/2iwxJfT4.jpg": "1e15f9644e6057affbfec7bbb205b4f8266fc149a691df735d9af0f03c2459d2",
     "media/images/products/5BWbjXXD.webp": "a38674e27f1ab09f0ea6aa436dd2e2953de79cd017a624badd0ea3dc5eea273b",
     "media/images/products/8obMvrIu.jpg": "f26ce7df6b4ea1f31b4d9e72ee6b2cc3489a08f6cfc2f72e785dd75cc48cd8a6",
     "media/images/products/8r0O7fQg.jpeg": "6575469ba7ab6452bc70dcb767330e10f668e1a03cee03eca40e584d01a7aeec",
@@ -6065,147 +6066,146 @@
     "media/rugtnocth1eexaosduqq.jpg": "828f1fbf79c119fde4d4efe38fbf08a0bbf086dc746426dc68cfc3aa0cc2a81f",
     "media/siterone-100.jpg": "527a128585fb23cb6f6b412c1bbc1928b9903caa782785b1a7a88d857153b026",
     "media/siterone-tablet-500x500.png": "cc283ad1e28f986da641bc1b2a0db9a45de9948f569ae75f43fa2bb19c694372",
-    "media/vial-render3.jpg": "1e15f9644e6057affbfec7bbb205b4f8266fc149a691df735d9af0f03c2459d2",
     "media/ya4wz2whufq1kfqxkuvj.jpg": "549940677f43f463bf537c231247610ca21adec01a270f8eebeca14fabd27979",
     "meds/groups/bicalutamide/index.html": "34a6cf02a564710ecc249a6b310750690aa5706d31224db0a1e18b4b87ef3ccb",
     "meds/groups/combination-minoxidil/index.html": "09e78b76dc72e902fb11f7619851ce904972067aa8570f6f1b7e8504bd3a92c5",
-    "meds/groups/cyproterone/index.html": "036c9df44832ebdfe158f44fcedc6acb0f754ac98926b1a71e3dcf2200204653",
-    "meds/groups/dutasteride/index.html": "c72dc944880ea612f46ebeb423c82860be7c14198ffb1ebe75e732561b1d5d9d",
-    "meds/groups/estradiol-gels/index.html": "2285f6a04b3cf8771d3e074e001f7857c36f89955297754fb59b7a51e7f23df9",
-    "meds/groups/estradiol-injections/index.html": "4359c20adfe8e5aee397854f657c8df56c627b93f5f4f35c82629ca9ccca5191",
-    "meds/groups/estradiol-patches/index.html": "41e46982f749aed8c5ac50a26cb1e33544f0dab6c363b46c83487420f167e22c",
-    "meds/groups/estradiol-pills/index.html": "814bfd51737eda014e3c93863c7acf4d3d2f466ad0c3be6d118508288343b7af",
-    "meds/groups/estradiol-sprays/index.html": "13dfba03e8008477324b574c22fd4ccb7115304a0587cfc6be586a4b90280479",
+    "meds/groups/cyproterone/index.html": "6d1ba6e9b158f1d1b9a8576f072be9ec3cd7cd0f406ee49e897d297838537b4a",
+    "meds/groups/dutasteride/index.html": "9d7ee1adcf14b2f1b8302cde602f49a445053dc0232e7943e751cf818f4e3948",
+    "meds/groups/estradiol-gels/index.html": "45e38e906c74bb977ac02b5a1726cdf1a51a51a754920b70e82b1833014c65dd",
+    "meds/groups/estradiol-injections/index.html": "8d3b5b45fcffc12c2205830342cfc42066dd327092a0a6602a93168a8ec9e937",
+    "meds/groups/estradiol-patches/index.html": "861ec0c57ad35fd3fc1574e52265154b858239d0fba66a563297cd3f3bf2ba13",
+    "meds/groups/estradiol-pills/index.html": "992d3634af8651e548dec985dbe5ddd40f1b062073650eaca2acd57d67c0814e",
+    "meds/groups/estradiol-sprays/index.html": "642517f67e8658afa2415be1f92bb843a704029ee7d5009f3f73edeb4a81e493",
     "meds/groups/finasteride/index.html": "cc17516194747464f4a54ecd5333c7a55f8c813dc200895b6dfa6e7343721190",
     "meds/groups/minoxidil-10/index.html": "85671a51ba1aeb94cf798065a3ccb3d1247d4048381b62a709f3d52434505351",
     "meds/groups/minoxidil-2/index.html": "e09f65b2ebed812a05366e6c96e78d349d7a4a50411647e9f3ac03f4adb3f606",
-    "meds/groups/minoxidil-5/index.html": "166249d383cd52cd5c377a7a6c107c0023ff2eaae4f30cd795106858292ab7c8",
-    "meds/groups/progesterone/index.html": "eb876c6b53eda841a9e5106719fc58071bd24ae29eb99e4d2fe8bbb16de35990",
+    "meds/groups/minoxidil-5/index.html": "696ef9f33b52099b97687e69cef946cb6cdcd9452ac54d882efb9793850da49b",
+    "meds/groups/progesterone/index.html": "353ddd10b34a2a87549d4de8e8fdbb00e5f1fc000c9dc079cc2df9fb4b492b32",
     "meds/groups/spironolactone/index.html": "4fcaf6a3ed987ad37c95f2f2440c33bdde94b69bfcd9fee2b25091d6cb0b3701",
-    "meds/products/astrovials-estradiol-enanthate/index.html": "c86e2a0e3172a87ee4b327df89bf3da78e6019b816467687975834a5917675fb",
-    "meds/products/astrovials-estradiol-enanthate-castor-oil/index.html": "f514182eb671600d735f25f2cfd3168470287adc2ede6b3ccfa604d3a96219fd",
-    "meds/products/astrovials-estradiol-undecylate/index.html": "8fbced0ce04a2ba80f65dc783c4267e39a2c7b5e558539ed13f91defa632f281",
-    "meds/products/astrovials-estradiol-valerate/index.html": "ee54a2aec12a4d4974a95c096c2ea987b21afbf6046f2ff759a7a58b5e381730",
-    "meds/products/bicalutamide-binarex-50mg-x28/index.html": "c45f0b7bb914d71f6c75415599f01797c2bea3b42415403d711141ebf7637272",
-    "meds/products/bicalutamide-calutide-50mg-x10/index.html": "8030ce0074afd8658332e6c4aad1cb500cb15766e12fec781dd6ef4d885cf300",
-    "meds/products/bicalutamide-casodex-50mg-x28/index.html": "5ff03ad2ae4a358a71c6abcf95f3b3a5d8d9af38d971b796f2f5acb04753b4ad",
-    "meds/products/bicalutamide-castramid-50mg-x10/index.html": "f16155c8b8ce71f0c5f3fe968d6aa93a165d07040f9ddde8e384c98fb1d7d1d4",
-    "meds/products/bicalutamide-procalut-50mg-x28/index.html": "7317579aa52491cd1edad3b1551db04f43a898c5a685be58ba20c489f916a1b3",
-    "meds/products/calyx-labs-estradiol-enanthate/index.html": "10ad7ed6a12c2f0a1fbc52506ef6c5c86852f87bffed7b3b92947d026150695b",
-    "meds/products/calyx-labs-estradiol-undecylate/index.html": "a72cc02ac6f01afd94f3575b969685afb82b58e46c13540aca76952decf77e50",
-    "meds/products/calyx-labs-estradiol-valerate/index.html": "aab531e963cd75f91e96b89abb7563a69c24814be6e2a5000826201607f5e0db",
-    "meds/products/climara-100mcg-x4/index.html": "853c2ba2fcdbb2ebc0ae32cde49903ac56e6372f413b3c1423ed734b067fd15a",
-    "meds/products/climara-50mcg-x4/index.html": "84f217bdd873fd9a614c709de837c1ddc53af72be5d298b6f473cdb63c56a0c4",
-    "meds/products/combination-minoxidil-finasteride-3-solution-morr-f-60ml/index.html": "b1eadd98a5da723b7e7901f9717c1664ff5724d67947237a70d599bfbb1fba45",
-    "meds/products/combination-minoxidil-finasteride-brintop-f-solution-100ml/index.html": "5a3a569447987537399f33f3bbcd7c378deab8e8f3dd12b2ebc674d7da6dd097",
-    "meds/products/cyproterone-androcur-50mg-x50/index.html": "eeb3cd0ea25e421e93b4ed260e52a9cac89a8e6c9106f469ec29904ec9236058",
-    "meds/products/cyproterone-procur-50mg-x50/index.html": "1c60062d9c871c3e3f6c05a599ea9a0f2aa8225bf94082f87591155ec3d96c69",
-    "meds/products/cyproterone-siterone-100mg-x50/index.html": "86ca8b43702802018de65d607e66479782c80db6c8279663d998140a02ac4167",
-    "meds/products/cyproterone-siterone-50mg-x50/index.html": "afc2934c41e92c929fda2f9053ee9f4520be29da42896f01393793d6b08ed531",
-    "meds/products/dutasteride-avodart-0-5mg-x30/index.html": "21117ad65c6960c291f75cc5ddc0c50da2192329f58a9c33172bbb8fabf3dc7e",
-    "meds/products/dutasteride-duprost-0-5mg-x10/index.html": "10a09d4304bb07068e0f9dfb0778a06d30f1187fb6acaccbb480ba617334f880",
-    "meds/products/dutasteride-dutagen-0-5mg-x10/index.html": "e4d088d19dfeb98889590ca6f2098871ab200fa8556bed2486c19dfba655b1cf",
-    "meds/products/dutasteride-dutagen-0-5mg-x30/index.html": "471a8371abea3b3c22cab66e5fd5cb1b52cec0cc9e569e20b8c07e699ba94d23",
-    "meds/products/dutasteride-dutaheal-0-5mg-x10/index.html": "95c2fc99207a723f3ab4956980913d93788732be05fcc666b21dd119cfe25fe8",
-    "meds/products/dutasteride-dutanol-0-5mg-x5/index.html": "61845f59cd40b3e5dab80448d81f8bf38d7b15db9f8e353d72765fc41da51097",
-    "meds/products/dutasteride-dutas-0-5mg-x30/index.html": "ad1d51e67e831e1130dbaa0b4ec08d098749b8345ec2812017e7218503fd5e13",
-    "meds/products/dutasteride-dutas-0-5mg-x300/index.html": "6270dd979d66258fb31e0b20ed29e625ae35c0e58cfd593daf51772392e566f7",
-    "meds/products/dutasteride-veltride-0-5mg-x10/index.html": "71f16948a730b29c93bd5e3c7ba386ea789d1b13433a928389b8d5c13a10e791",
-    "meds/products/estogel-estradiol-0-06-gel/index.html": "85f5f2afb7be5e39867fa9b7fc4e4f4fe077400360e4bcd1bfdf6e1b1f4b9a56",
-    "meds/products/estova-2mg-x84/index.html": "a51d237246df64e0547d2cf9067ca5a3f488a20bee9fa6b94e565dbd2191b234",
-    "meds/products/estrabet-2mg-x28/index.html": "95bad0420e5f13f5b22cb03c173a5b1a609dd17588e8f4711aaaae1544c8503f",
-    "meds/products/estradiol-epic-pharma-usa-2mg-x100/index.html": "ad02da3e594751adf52f7022f091aac3c7a571652668ce10c644f3fef84f1645",
-    "meds/products/estradot-100mcg-x8/index.html": "27d5304cf83e6ba1402ba544d0f5479a6937a6d71e68d6a2966bce10b21c8a98",
-    "meds/products/estradot-50mcg-x8/index.html": "76bdded9d1e02b9cc0823ed45ac9e85cbfbba0d25581580de65ed863c0542123",
-    "meds/products/estradot-75mcg-x8/index.html": "1951bf01e92d74713a94b7de96bf1754bdf8aa68395e5ad936d5a8394d6ad680",
-    "meds/products/estraheal-2mg-x28/index.html": "0296cd94ea10005942f1450f80801deba68d76e20058f2fed392314c26952546",
-    "meds/products/estrapen-estradiol-enanthate-pen-cartridges-3x-3ml-50mg-ml/index.html": "1a59d3a9bad45679052589eda493f1ff38b1df2a60954d944f649cac449b960d",
-    "meds/products/estreva-estradiol-0-1-gel/index.html": "37185765b5245bb14532a4dcee8831d31b0b4cb8934a49a621fdbcad1e744000",
-    "meds/products/estrofem-2mg-x28/index.html": "e4a582dfefc912052326aa61f0e9d21414e793e15542e9cb74799c35f02867b9",
-    "meds/products/felicitas-estradiol-enanthate/index.html": "063debaf31297536483f06755ecf7c08d61d5fbb5d01d8c423ef5861bf3816e5",
-    "meds/products/felicitas-estradiol-enanthate-in-grapeseed-oil/index.html": "8357f0a6f380992549d09434f5c3a5d87fb2f2f26c912aa92a6555d2f48eca18",
-    "meds/products/felicitas-estradiol-gel/index.html": "3f8c3e82b5e712b95f5893d1024153a85abedf9cfcb426990e8c4bd2645c238c",
-    "meds/products/felicitas-estradiol-undecylate/index.html": "1bce38b53ac6fb1eeae8ac1f99876e338031b29a4e4a258abd7d972485f22bac",
-    "meds/products/felicitas-progesterone-suppository-200mg-x1/index.html": "bce5b922628184ab30114d7326b89655aee3fe2559642673d56b708cff989e11",
-    "meds/products/finasteride-finalo-1mg-x10/index.html": "758db32fd2eebe2f1873cab1f18267420ef95a50b0c3032e6c03bde89ace98f4",
-    "meds/products/finasteride-finalo-1mg-x100/index.html": "472c893285f5553f543f696999aad124f653283f1ec74d33ba1aad3ab206a9aa",
-    "meds/products/finasteride-finast-5mg-x30/index.html": "018f6fe3033a3ad0ca7c876ce69106ffc2ceeab4fa7478e906dcc3350b82ab7f",
-    "meds/products/finasteride-finast-5mg-x300/index.html": "2da2e7e5e76db8d4680bc45f96f4a6e56fa78f07574273131f1d317d31bd35f7",
-    "meds/products/finasteride-finax-1mg-x30/index.html": "0436c54f7852de8d6de7460b1b36aedfcc0cfdafdc9d5d408f2e79f6291ff0f5",
-    "meds/products/finasteride-fincar-5mg-x10/index.html": "720b7421ae806c8d816afacdd453067d1c563215736a92ccb0b098357b92cb74",
-    "meds/products/finasteride-finpecia-1mg-x10/index.html": "a4555d661f31c9435a53edc0820fabaa5cd52204f49c0365eb6eaf00b91e35cf",
-    "meds/products/finasteride-finpecia-1mg-x15/index.html": "d1f1019239356b99d0e780039f50ac5dded603752f5c67e58f95d5b3bd9ca1df",
-    "meds/products/finasteride-finpecia-1mg-x150/index.html": "adea2b689f7eacb3261f33f431beaa7149ce3768172515f378e8e30d7c2ab6e2",
-    "meds/products/finasteride-healpecia-1mg-x10/index.html": "4461d274e0df7106b2db34ae04327df4da46a774c8a6e157821bc8a8cff57dc4",
-    "meds/products/finasteride-healpecia-5mg-x10/index.html": "430a33340c3e098645ff62f66f27863711372c29f510a35480f8ab9c6f1bb2bc",
-    "meds/products/finasteride-proscalpin-1mg-x100/index.html": "6bd5421c66bdedf8bd0a3908b7466eb82a1d8c0b55deaeba7b46de77238302ab",
-    "meds/products/finasteride-proscare-5mg-x100/index.html": "7a4a08f190659a20cc03f84f5b796768c22e49da0adbf5b94845c21d3ec27784",
-    "meds/products/finasteride-prosteride-5mg-x10/index.html": "9eb86bd74c7b57a0d240f0bcdbc922b0a06b97a77c67999d906a08d99dbc82d9",
-    "meds/products/finasteride-ricit-x100/index.html": "a38f4a30d1d50f35b6f682c138ea7d7b8a6db08f0ff21e84738f0dd451f27810",
-    "meds/products/gynokadin-dosiergel/index.html": "9ffaf10b69a952837fdcb0bc5dc064cb184ec191c876ac388c614923a1fef496",
-    "meds/products/halcyon-estradiol-cypionate/index.html": "81c8c80bd59340f60b59d47073924c266c7fbb89c8f06873a81f4daa3add1a94",
-    "meds/products/halcyon-estradiol-enanthate/index.html": "165d81aae3166da2fb30ef165810af4f9e83fac5cd573c0e04050bdacba61ffd",
-    "meds/products/halcyon-estradiol-spray/index.html": "b42dfee84c1fc876e4bacae3cb17d81ee57b91103db7410a1c8db997aeb85fde",
-    "meds/products/halcyon-estradiol-undecylate/index.html": "b632293fde1bbe161bc553c107ff4cca182d3651a1296fbc005bfea4f4da229a",
-    "meds/products/halcyon-estradiol-valerate/index.html": "9581df14b20a99a9ae60f9a63fe1c41aa07ac9041ff7c5ae0781fc427ea2a8af",
-    "meds/products/hera-hrt-estradiol-cypionate/index.html": "fc052f29030ea2e7e4a6ceb7c17c531ad0a68b52902e8e0530499c70bdc97d9e",
-    "meds/products/hera-hrt-estradiol-enanthate/index.html": "7f6c926a2d01c493fec710d4092da2970bb09de20b099406e27823a43e41f796",
-    "meds/products/hera-hrt-estradiol-spray/index.html": "c1a016c83467aa2c1652825180040d30c702c829f42961bdef9d5971c08c86d9",
-    "meds/products/hera-hrt-estradiol-undecylate/index.html": "6c6e2e72e8ef775d9cce1d8eef924fd6a6896e6d15fbaf8eefa6187467c01c03",
-    "meds/products/hera-hrt-estradiol-valerate/index.html": "045dad836d02ff7c8d189dd9231e26702e5c23e9e451395cb7d56ab8a0bf4430",
-    "meds/products/hera-hrt-progesterone-spray/index.html": "e159603dc04949b6d112349d6fe2a59f5d5f51d35e4d7dc93db95f1af2a0d932",
-    "meds/products/index.html": "926901a551608ed53c8cafb5d8358e438421d0900c52261676a8fbb141a5f110",
-    "meds/products/minoxidil-10-solution-hair4u-10-60ml/index.html": "0d624cade7460b1581c5608001d4ca960c395722b627a3a541b5c2164087f8a1",
-    "meds/products/minoxidil-10-solution-tugain-10-60ml/index.html": "c97fb7755d72358d11448bbcab25442e03c8502d3f35781895edaa7f9ee58100",
-    "meds/products/minoxidil-2-solution-hair4u-2-60ml/index.html": "8bb11b0edc513a1c5cfa7acf92d03c66162c0350fd8931b87e80e27bf4f71b03",
-    "meds/products/minoxidil-2-solution-regaine-2-60ml/index.html": "68ab62236ec1cfe2cac00495fa3434b0cd85246526aac4aa421b9aa7e9d681a8",
-    "meds/products/minoxidil-5-solution-hair4u-5-60ml/index.html": "084cfc8ee0b6434ba3d7cda084ee210fe71b6e892be63177b8a3c820271a1e3a",
-    "meds/products/minoxidil-5-solution-mintop-forte-5-60ml/index.html": "70a35b01cc0ff8fa642052d4dc1d1b4b8843bd66c7dff6474c730de4cc95deb1",
-    "meds/products/minoxidil-5-solution-regaine-5-60ml/index.html": "68a8cc9e020abff5154778633c33dbcd94a8a0d03e75f74d66d2328244ec3544",
-    "meds/products/minoxidil-5-solution-tugain-5-60ml/index.html": "150e8e3803c9f8cd5e3b5fc4448fcd032b14dc201f328f17095a74be003c7423",
-    "meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml/index.html": "256c4051108be3ee7000b0e7a407ddb4abc26c9292e1869a20f0456aafa3e30d",
-    "meds/products/otokonoko-estradiol-enanthate-10ml-40mg-ml/index.html": "891888edba94e2c33296d680f056379c23c043bdce70caeef4ed346dd40134a3",
-    "meds/products/otokonoko-estradiol-gel-55ml/index.html": "7ed4e98b201a13c43bd2fc61da546d39828b37d9331d9cd2838997e72c4a7872",
-    "meds/products/otokonoko-estradiol-valerate-10ml-40mg-ml/index.html": "544c49b108fdb742f6be3674fb2678c36225bfd3e8b18828bfdec48cdf89e134",
-    "meds/products/pawsnax-estradiol-enanthate-10ml-40mg-ml/index.html": "67d358d85b8af3b219c75d064c18a832a55501c2ae8c4aca426cb335e9b1b74c",
-    "meds/products/pawsnax-estradiol-enanthate-2x-10ml/index.html": "ccb67a7bc5681c3f280d76672a1109b70bbf06c21b54a9002d180bdf4d19d038",
-    "meds/products/pawsnax-estradiol-spray/index.html": "81aaa204e986aed51ce1d4a812c03814df160dbf2d78f51d84936287fe0532ef",
-    "meds/products/pawsnax-progesterone-spray/index.html": "0948e0db55f8ab9a4365b0c7b313724b8905219b549da9e5c81a984fa2d4e2a2",
-    "meds/products/progesterone-endogest-100mg-x10/index.html": "f4360ff972703a0581e13dba994dd4e56dd99f366faf90bbe22ff802dfe2e051",
-    "meds/products/progesterone-endogest-200mg-x10/index.html": "739d88ebf42a23aaa5131aac45dc348859b7fc35bb1f02bc387e0e601c5be3e5",
-    "meds/products/progesterone-gestheal-200mg-x10/index.html": "66ab57532fe853ab3b4e0aece4a85722f30f7c71afed67a0940de9f17f47d96f",
-    "meds/products/progesterone-microgest-100mg-x50/index.html": "6668c58aafeb42999d64533b124e50db03b8c37249fc5491ab625967dcd5d6d2",
-    "meds/products/progesterone-microgest-200mg-x50/index.html": "d2acafcbd7e3fed7695ecb8d6f877f435f2391709f0fe55a2829d8d2305f0285",
-    "meds/products/progesterone-progestan-100mg-x30/index.html": "471c98938099ca350edcd5e9c188213d24c871ab343729c8c7ee56ad1c9d7236",
-    "meds/products/progesterone-progestan-200mg-x30/index.html": "40cab085f082472e3d6a90f2cbd150371a2618bf610693a86f40397ca8f95418",
-    "meds/products/progesterone-utrogestan-100mg-x30/index.html": "9bc61485fbdcada8bd6563de12c1e3d27600a3357a7657e46fce7cec86d630e2",
-    "meds/products/progynova-1mg-3-pack-x72/index.html": "44d9d61ccf8e71cee04f3d20b55242468f2670a3e377c2f90bf55c49a2544196",
-    "meds/products/progynova-1mg-x28/index.html": "ebe5ad6d033c6cf1a72306ae47ff7ea5cf6bce2b06a67631be8ce542c3cc762b",
-    "meds/products/progynova-2mg-3-pack-x72/index.html": "b5f630e9fdf0526de2c41fb3b517ef35035158f1523a9429801b4537e0b827e4",
-    "meds/products/progynova-2mg-x28/index.html": "cb6ffeb15039927f4af6c864b49b63cf324369a086dddeb2297c048339102e03",
-    "meds/products/proleta-hrt-estradiol-enanthate-10ml/index.html": "36e880aa14a120b523f611854c1ff0b8b6407ebbce19d4cddbe923248e64c611",
-    "meds/products/proleta-hrt-estradiol-enanthate-5ml/index.html": "2e05f497fe03536db38dab96446a68aaaf17a5272c532010d8f681a28a911d55",
-    "meds/products/proleta-hrt-estradiol-spray-30ml/index.html": "0dfdb58189851e07dbb0fe5da194a2c09690d50ff4581a152073e968e583aa22",
-    "meds/products/proleta-hrt-progesterone-spray-30ml/index.html": "5ce2bc46e98c5ee86490792458628e1570f048ffd1e6f6a82563b5a4e5cc51b8",
-    "meds/products/sandrena-gel-sachets-x28/index.html": "248ff5503c22875259d5003dcbeabd15c75b7207e73553dfa0e40a6f7e38eaf5",
-    "meds/products/serapharma-estradiol-enanthate/index.html": "e48a639544f5a402c7e57899ebf146798fb10ea58fbbc50006a2693b799851bc",
-    "meds/products/serapharma-estradiol-undecylate/index.html": "0d6b6880ab46f1595b3dc2adb769dddbc6bc44dd6524fd6a35d8cb3207969355",
-    "meds/products/spironolactone-aldactone-100mg-x15/index.html": "12d96f1f1576911bb2acf882b0fc04647c5e1f3c56c19c575723f5bf06635d59",
-    "meds/products/spironolactone-aldactone-100mg-x300/index.html": "959a0e2fb53f40fbb4fe4f29d3a5ad23b80bc3ab038a6136f4dbf23d77e7f769",
-    "meds/products/spironolactone-aldactone-25mg-x15/index.html": "4e307b3555d0c8c101e55c58abb3cf6f4923243ec0378f17eab3e45720a6fdeb",
-    "meds/products/spironolactone-aldactone-25mg-x450/index.html": "3a041ae8c3ac7cf552f6923efdec232b3f35c67bb87b70ef8d2d4cb84fcfe841",
-    "meds/products/spironolactone-aldactone-50mg-x15/index.html": "51010e61850c2f47364521c12e3afd2e503f69ed797a1b6bbb20b723be10ab6d",
-    "meds/products/spironolactone-aldactone-50mg-x450/index.html": "2b5b085993b6e940eb1c8c215bd05d5c5766b83b314911b8031c2417b98fe9c5",
-    "meds/products/spironolactone-spiractin-100mg-x100/index.html": "df9466cca0a5d54f4ef4d460ae4f7931513a99ff9d340a6d5be26ae46f3f4b04",
-    "meds/products/spironolactone-spiractin-25mg-x100/index.html": "e9a3bddc08d8eb68091582802a6a28c6f6a5cf12111829ec4556cb959fb09017",
-    "meds/products/symphony-labs-estradiol-cypionate-10ml/index.html": "f3d8957c0774c37ce2c367407966d5601622bb405b03805d899c9fb3e89ec5a1",
-    "meds/products/symphony-labs-estradiol-enanthate/index.html": "68467529cec5ca0357ceff6b265a91e2a563bf00c3b90533ae4e914a43283b63",
-    "meds/products/symphony-labs-estradiol-enanthate-10ml-castor-oil/index.html": "3c42eff5b3a840eeb3030e9910c92dda780a8fb710cd986a9dd014efc7fe8617",
-    "meds/products/symphony-labs-estradiol-enanthate-5ml/index.html": "9af4157db4e5f98dc4d1a9525694524a511920963f8ab7c7ab7ca16f5a76cbdc",
-    "meds/products/symphony-labs-estradiol-spray/index.html": "e609f00a362a838e1ffcc3a5ce8e04fa4b1a4a9b2352b6ca8421c5e741d9c938",
-    "meds/products/symphony-labs-estradiol-undecylate-10ml/index.html": "d12cb3f089ebf74151a607fc8c6016d28dd13537a7baed5379385542f20a6430",
-    "meds/products/symphony-labs-estradiol-undecylate-5ml/index.html": "91a6a5735cbddf2eb022c813c5938076383f059e7d07e156319dc0f5b6050587",
-    "meds/products/symphony-labs-estradiol-valerate-10ml/index.html": "90287d395b2014baeeec3c8fb58a9cb7fd6308f88c4665cac5e22ee4f215d691",
+    "meds/products/astrovials-estradiol-enanthate/index.html": "407b6d2a23357d88ad27e3d068459a60a7ec0b9848dfdc53f888f4e7d450701b",
+    "meds/products/astrovials-estradiol-enanthate-castor-oil/index.html": "28df601e63796a4a074a0153f73ff0b66aa3250929ce088e27da5bd6aaddf8cf",
+    "meds/products/astrovials-estradiol-undecylate/index.html": "5df078b4e5f52ff209f7333c28b2799d30c0927d9148e9d6554e3d32fc4eea39",
+    "meds/products/astrovials-estradiol-valerate/index.html": "97713c9aa22be290f931f2dc58853fedf9f835540fc1f821e6a62d159bf5d937",
+    "meds/products/bicalutamide-binarex-50mg-x28/index.html": "89643312c223cb250972e10181e2a587a93524387260e1d541fe0bb841fe1f52",
+    "meds/products/bicalutamide-calutide-50mg-x10/index.html": "d3223ad15124441ec684af0153c74efb7aa7b837412487a59cfb82d6ac1b1e47",
+    "meds/products/bicalutamide-casodex-50mg-x28/index.html": "46b10c46160616b70685ced7fdc0b71eb1d4941a74b66f515b7ba396bf06d870",
+    "meds/products/bicalutamide-castramid-50mg-x10/index.html": "fd4e7005ab00be661c89df4bf27550dfcbba954b3132d003045ae6b6bacc22cf",
+    "meds/products/bicalutamide-procalut-50mg-x28/index.html": "0ad24a083772d2ee319df1934f5befe6abd02613652fd2959f6d2c6c6da1af04",
+    "meds/products/calyx-labs-estradiol-enanthate/index.html": "5791cf7650d3d0638a1f13ecc2bedccad4334b33cc48858795616cedd92e2dcd",
+    "meds/products/calyx-labs-estradiol-undecylate/index.html": "5db129768f0f120b3a0efb2f7fd1bd949e5b6b9aefedd052d76a5ac90473d4df",
+    "meds/products/calyx-labs-estradiol-valerate/index.html": "3d0e7c295a06be4c176a863938b08c7f405c5493a1630a1387fae074d109b321",
+    "meds/products/climara-100mcg-x4/index.html": "41ba07e6c29fa5ec1fede4b58ade9dd9a5e68a2caf3dd1025cac10e07959885c",
+    "meds/products/climara-50mcg-x4/index.html": "16960e983246492e7e5658e61960268f5698f2935faf0fdcb2b8708ef448a62f",
+    "meds/products/combination-minoxidil-finasteride-3-solution-morr-f-60ml/index.html": "cb3d0152eb06ecb87199a1b6cb4ff4c0e217de7d31f55fe7dc9670250dc15580",
+    "meds/products/combination-minoxidil-finasteride-brintop-f-solution-100ml/index.html": "469323f74a8c3e358667103d86a9a420d4fd8305bb43e3d037f31b74806d4b70",
+    "meds/products/cyproterone-androcur-50mg-x50/index.html": "89d5de358720912d7fddefba9a5ae44f9ae3eff15f54dfb003d955a8b157458d",
+    "meds/products/cyproterone-procur-50mg-x50/index.html": "bba78cfe5223a7debcd8e42444242625409785b30a17fa1764e041f93079cf55",
+    "meds/products/cyproterone-siterone-100mg-x50/index.html": "601b7bab0a97a1e1d5fc33fe29257f797c62fc13c1aa622f8e1c6faa9c1311eb",
+    "meds/products/cyproterone-siterone-50mg-x50/index.html": "3705199d70fa6268532cfd6ed4aa90fd72234138bbe82a4d8b28d577b0ef7a9c",
+    "meds/products/dutasteride-avodart-0-5mg-x30/index.html": "6e58bed092c9a036cb88bbcaa19420d668f105e3516f9d1083aa96335e52220b",
+    "meds/products/dutasteride-duprost-0-5mg-x10/index.html": "100be3dcca08a764ce9e5465f828659119eb05d6ac71d73dbeae400dc1a148f9",
+    "meds/products/dutasteride-dutagen-0-5mg-x10/index.html": "b809afac933281a906941adbce5f62f331114a3ba660ba0f856915d6ffef8b3d",
+    "meds/products/dutasteride-dutagen-0-5mg-x30/index.html": "a42e0aa38076eca06213b639345888972df5cbef0065a505c4d78aa0c191c68f",
+    "meds/products/dutasteride-dutaheal-0-5mg-x10/index.html": "853b46476c314bbdedc80b84caf7db8d39bf828f363a345259bd7cd727bea920",
+    "meds/products/dutasteride-dutanol-0-5mg-x5/index.html": "0c6dbc6c78eb3e7c0d186a41893a763a9840166a05e18d4ab78c6bc6a613b275",
+    "meds/products/dutasteride-dutas-0-5mg-x30/index.html": "caf598ebe76ef1dec5673b56ee496cc94b5330d44ea59218e5ba80879130bd84",
+    "meds/products/dutasteride-dutas-0-5mg-x300/index.html": "af12fe499c9e25ec0aba642e7536296d0e6fd8d3696c98c3471e0e363aa7af76",
+    "meds/products/dutasteride-veltride-0-5mg-x10/index.html": "4e091f47f4fa3289199f3a3d40ff91bfd2d641b6ccd38d79063e0bd213689b8f",
+    "meds/products/estogel-estradiol-0-06-gel/index.html": "507eda1398c993a4f9c439e22f66f8c2d7b5b88cd5821371aaa1dc93c7cadb00",
+    "meds/products/estova-2mg-x84/index.html": "86465e302f7b1eb05bc691ae8baad5b7091e4a1e2feee29fd618ea8b79cc2bdb",
+    "meds/products/estrabet-2mg-x28/index.html": "6957354d9481e7837dc346264e77ca30fae6ae982fc46719a3a0c73dd011fd8a",
+    "meds/products/estradiol-epic-pharma-usa-2mg-x100/index.html": "23893a06673c2ca4485f0295431e4d75d5017d9ab44829cfe1cbbe4df0af13e2",
+    "meds/products/estradot-100mcg-x8/index.html": "a61823dda4c7b77e54cd361dca18232f30daed4b2ca4bd8ab1418b083f603c6c",
+    "meds/products/estradot-50mcg-x8/index.html": "58fde759633d4d829b38649e72d1c6beb4807e1938d0b58bdc0fcf1084f15994",
+    "meds/products/estradot-75mcg-x8/index.html": "c213521ffa90914f02633a46b167d9ad55ab1c1d12894ad84e40add7458ac334",
+    "meds/products/estraheal-2mg-x28/index.html": "a6de0b0f099a3c669a5bda065678e614e132c8946af7a5bc07f20a44e76bc8a8",
+    "meds/products/estrapen-estradiol-enanthate-pen-cartridges-3x-3ml-50mg-ml/index.html": "b362efb59eef2f7b30d54931117a1deed2c3f1b7fe06399eed82ddcf1ce3e36d",
+    "meds/products/estreva-estradiol-0-1-gel/index.html": "25aa188cacbe7e67aec400e8dc8a33b224ed7c83e2e4d7e49dab0200c8e16046",
+    "meds/products/estrofem-2mg-x28/index.html": "b1436193766d79048ecd5f24b8ed79c31c0b66f3b374b9b9d6558d47d5c1f1f0",
+    "meds/products/felicitas-estradiol-enanthate/index.html": "afee5f5415273edb1e36d3fc0fdfd1a61a53e3d04c5ee8e4eebe85e1915a9f19",
+    "meds/products/felicitas-estradiol-enanthate-in-grapeseed-oil/index.html": "7431c802171f302a72d1bc2f27feb31ef6495572bf94a6696d4e5ae2630e4a55",
+    "meds/products/felicitas-estradiol-gel/index.html": "76de2c179a51b8a402e823f830a089d2ddf4ad21cf367d18cf37d30173201406",
+    "meds/products/felicitas-estradiol-undecylate/index.html": "82242da2987a50b9a7c243c4f6755de32f67f1da7f01ad1979d83b766e9610b0",
+    "meds/products/felicitas-progesterone-suppository-200mg-x1/index.html": "8dd2baa27d4ddb7de98598d0b162fbf0447ea8977c85272373e9799533591254",
+    "meds/products/finasteride-finalo-1mg-x10/index.html": "3dd0591988539412970853093bb6a9561a32b706fedca1c1b751fb392c7c68c9",
+    "meds/products/finasteride-finalo-1mg-x100/index.html": "8408549f2c22e087d077386c43c7194cc2d220111a834672a934d2c303aa72d3",
+    "meds/products/finasteride-finast-5mg-x30/index.html": "364783aaba4e786df14332cac645eb3713af33302023a583880d224d096fab20",
+    "meds/products/finasteride-finast-5mg-x300/index.html": "9170c73368fc2a4312cbd639c41701d412ff218cb09fd0cd77085181117711b9",
+    "meds/products/finasteride-finax-1mg-x30/index.html": "701b6ba48934b320584278adbbbdf96503c996a03bb5c3b0da664894a2a35c73",
+    "meds/products/finasteride-fincar-5mg-x10/index.html": "511d2cf83f9393209fe0a48c4bd9657ce5a1101dc43dbfd7ff0cc61004772793",
+    "meds/products/finasteride-finpecia-1mg-x10/index.html": "168f2dcf8d533e7b85e05ea2168008557a1989a248db96fd683c92004be3e596",
+    "meds/products/finasteride-finpecia-1mg-x15/index.html": "b74ea772eb63b43aa819672b9291b09f060baa2008f7d07ae7fec54f172350c2",
+    "meds/products/finasteride-finpecia-1mg-x150/index.html": "4f7455de6b71d2d85b7ce7f1c1811083039f3d35437801fd617c00ccceccbc3a",
+    "meds/products/finasteride-healpecia-1mg-x10/index.html": "4e2f3f8c8aece47e4b72d38ad78bbfe3c878afe5645b4ebd3bc428d513ef96f2",
+    "meds/products/finasteride-healpecia-5mg-x10/index.html": "ca14ce804dce451fa0096adff31ec313b09334fad49790f3c25cdb09fb9e8a8b",
+    "meds/products/finasteride-proscalpin-1mg-x100/index.html": "187f0642b3c5e911d0f1fea129ad9c490e02c3279416c84057db1556fab48f80",
+    "meds/products/finasteride-proscare-5mg-x100/index.html": "5a17926c5be86c53f1bc417bd4e506385d974eb0f891d2589e19e808416624cf",
+    "meds/products/finasteride-prosteride-5mg-x10/index.html": "4523703675a3df6aa8887deee11e16dc8d7e54f78bedd123c72bb40eda9b324f",
+    "meds/products/finasteride-ricit-x100/index.html": "e0e6d8aeaf630785ed353e43cb384c47a1fe77f0a432f2399ff056963335520f",
+    "meds/products/gynokadin-dosiergel/index.html": "94bc9a343be8f44bf56137af56de7ea5941e001e065e7de56299731560dbabfe",
+    "meds/products/halcyon-estradiol-cypionate/index.html": "0a8f642957d44335d682e63a227897b1c2f07c448453fde6fad38db33572689b",
+    "meds/products/halcyon-estradiol-enanthate/index.html": "897f4944c2d6f30fda22d0bd51cfbf89955ff200f75b35b0a939d9b6cafee8ac",
+    "meds/products/halcyon-estradiol-spray/index.html": "8d48127a986ee78469bac805cd87a5cd6342d3a09eccd46cd300aad52eed3501",
+    "meds/products/halcyon-estradiol-undecylate/index.html": "db6434a3b5410a5c6223b872226658560650e98aa3df75e12b84a8d0150bf0fe",
+    "meds/products/halcyon-estradiol-valerate/index.html": "69ef1da124523a583015c8f63b3fe63f4d969f64aa543a3325740d37be7c5df2",
+    "meds/products/hera-hrt-estradiol-cypionate/index.html": "5bffe8f6d028969aeac3e11d01d07b578c04f05d96c10d93ee1231ffda898c2f",
+    "meds/products/hera-hrt-estradiol-enanthate/index.html": "87c3c87e49dab2dad952243680fd5ce0a874fa128538a53c03fd06a4fed24e74",
+    "meds/products/hera-hrt-estradiol-spray/index.html": "fb25e3d2a739bbbc24e0f70a99b5cf4dd963a56b28c8f009242a6a94e3cf2fd2",
+    "meds/products/hera-hrt-estradiol-undecylate/index.html": "0b433b905becf5a53c335ee38b175965a28a52210754d4dd86d3995612cab1fe",
+    "meds/products/hera-hrt-estradiol-valerate/index.html": "58445a99a90dd6a390c08efac3bdc1b589aab3bb756d8b3ff0d60800eb8ccc35",
+    "meds/products/hera-hrt-progesterone-spray/index.html": "b7f0c955885b69881c611fbb966eb3414fd2e0ab4aca90a78e22e1b529e3bd5a",
+    "meds/products/index.html": "f609f373385f1ba5a2e80cee0a027346722d636ac2e1ab5c824a7a81b1359b91",
+    "meds/products/minoxidil-10-solution-hair4u-10-60ml/index.html": "0f230b1b754fee6669549dd136d28d7ba89d585bd0b232973f10d24c1d8b09a8",
+    "meds/products/minoxidil-10-solution-tugain-10-60ml/index.html": "a55fbb4477f57ec8e156ea94f156c730a936bd98d2a5d367ee960e6c75144f88",
+    "meds/products/minoxidil-2-solution-hair4u-2-60ml/index.html": "0127e53ce8436da98720bb29a8532f43fa7adf731af73d5959cbb9a3072827fc",
+    "meds/products/minoxidil-2-solution-regaine-2-60ml/index.html": "7f97d7077281e2c9c54f596f58176d540c04890c843b0718334d425282b09b4a",
+    "meds/products/minoxidil-5-solution-hair4u-5-60ml/index.html": "9eaebba0360f0306ca6731b0b00b79023482ef585d55a43c9e5313889e16e6ae",
+    "meds/products/minoxidil-5-solution-mintop-forte-5-60ml/index.html": "83c425dad05a3770cbaa0c51167dd2aadfa7a07a5a263a78b870e68a1bda6bc4",
+    "meds/products/minoxidil-5-solution-regaine-5-60ml/index.html": "4ace65c65ab9ceb6e2321b0716b0181e5c1f5ee8cb29c35890a4a5d9ba753b96",
+    "meds/products/minoxidil-5-solution-tugain-5-60ml/index.html": "01d27439663e2ba5c9cd13f975c67635f86a0be0c9358e1cfe8ae7c70bea9675",
+    "meds/products/otokonoko-estradiol-cypionate-10ml-40mg-ml/index.html": "0b1f2295773b7e8b0bc8750373ac5a9882918b64e7131b6c7e366721b508d69b",
+    "meds/products/otokonoko-estradiol-enanthate-10ml-40mg-ml/index.html": "92af1b576c1a8ba47501228a5e6299a9db95ebb5c92af5df5fcc541153ec6d84",
+    "meds/products/otokonoko-estradiol-gel-55ml/index.html": "6b03578303ae9ca9cddde12a96110841c5d9730cbc4dd82566040282f257fef6",
+    "meds/products/otokonoko-estradiol-valerate-10ml-40mg-ml/index.html": "7d0a87f7e5f2e44499f1c05a4e63dca188a89525ca35e4ed766174a35762ffc0",
+    "meds/products/pawsnax-estradiol-enanthate-10ml-40mg-ml/index.html": "6ae9a31833dbcaf5fce13623012f0521f8c9bbc5494eaab2b56030b9fbddada3",
+    "meds/products/pawsnax-estradiol-enanthate-2x-10ml/index.html": "71f50ae51e645746a2619a45e35d562dac019863dc8f33375cae6e77208504b8",
+    "meds/products/pawsnax-estradiol-spray/index.html": "68f76f1991902c73faa6ffe472e89368e68444743a7288f6a2d9b2154366c167",
+    "meds/products/pawsnax-progesterone-spray/index.html": "eac7d4264765823db80e2711da690fed89b4c7d39f993357987315dd5c114570",
+    "meds/products/progesterone-endogest-100mg-x10/index.html": "a279717deff13e83d3baef012a24c22f2d1152468064f9cd5bcbfd98f59fa11b",
+    "meds/products/progesterone-endogest-200mg-x10/index.html": "44990d446d1a750636d586b515e826fa67e60c2bb90e6eff6960ced57cafeb81",
+    "meds/products/progesterone-gestheal-200mg-x10/index.html": "257e56de7efd640ae81e92f9fd7355bf28850e0b747b7c43e37346eae3b0e07f",
+    "meds/products/progesterone-microgest-100mg-x50/index.html": "eb4d9c2a28dd73a20475bcf144ab8e14f0a257a532ab5e25775b3ae95254c73e",
+    "meds/products/progesterone-microgest-200mg-x50/index.html": "9218cad9a53e624e4123f4fec2de083fe1f90463e0964293a317fe5da9e0a8e4",
+    "meds/products/progesterone-progestan-100mg-x30/index.html": "fb6231b9a581ae1cb7e14d0f0825f5b948415d59a99f88cd593e8c684feef7df",
+    "meds/products/progesterone-progestan-200mg-x30/index.html": "41322aad0d444b9ef150054f5fde1f5be532c8ff4e89b370455f91c15d95094d",
+    "meds/products/progesterone-utrogestan-100mg-x30/index.html": "f26cd1937373a2eddfb7a727afe6f60d047bc672f0c4767c7deec234a127db1a",
+    "meds/products/progynova-1mg-3-pack-x72/index.html": "4698be03b294846a908c1f65a4b0fd7d022b9ec58e053280eec622d22a34008c",
+    "meds/products/progynova-1mg-x28/index.html": "4dd816e3c9248b9c432f2b681baa9741d778f4c2f1c9e6f8b7b6872723f965fc",
+    "meds/products/progynova-2mg-3-pack-x72/index.html": "9a395eead5e0fe783cef7092b5c41065640c5903de9fcbd6afe8c541d3145806",
+    "meds/products/progynova-2mg-x28/index.html": "dac41bcde097da4412b72b88849ce198d6749e32d402c92e6eecb9d365454a86",
+    "meds/products/proleta-hrt-estradiol-enanthate-10ml/index.html": "e607ec7c7b95bc2af1bf7c53d52af9fe542b67a657934a4aa44fd59f3f670b1a",
+    "meds/products/proleta-hrt-estradiol-enanthate-5ml/index.html": "d657d9b8368059ed434b91c4293888f053e976162ac6b8fb3d66ff18b6dadbed",
+    "meds/products/proleta-hrt-estradiol-spray-30ml/index.html": "6bfc766eb6ac0ecd662534986dbe5f4ab3f11022997be950d7d8407491ef25fe",
+    "meds/products/proleta-hrt-progesterone-spray-30ml/index.html": "c165de1e57aadffe071e10807e400326407cee014ea394a068016232b090cd6c",
+    "meds/products/sandrena-gel-sachets-x28/index.html": "b904ec2d935e0d694b32d21d92cb8a1abb3a9e4abc957643eb35a07a3a99df9d",
+    "meds/products/serapharma-estradiol-enanthate/index.html": "3247d49a403e8dea5dfffc3aad3fca104c98b8edc95509c52db726e4385dfdce",
+    "meds/products/serapharma-estradiol-undecylate/index.html": "7db267b64e8ec313f309719c7ee577b31ebbcda1e34783bdd48deaf932d9a31c",
+    "meds/products/spironolactone-aldactone-100mg-x15/index.html": "7b505b75264216e6abcfafffed62b321bf67c66377e8fcb93bce26703522afad",
+    "meds/products/spironolactone-aldactone-100mg-x300/index.html": "a4bad8c3b3ffd1dc725567eeabc1e064acc61df1d8a2926f47f4795afae05d1f",
+    "meds/products/spironolactone-aldactone-25mg-x15/index.html": "7c111a1db741a7efc6ac16b7f1d4ac88d4c0b33e9d020fd573ac5a2b5d99fa19",
+    "meds/products/spironolactone-aldactone-25mg-x450/index.html": "98a17d10a001f5a010e06b1b1a53013c3648ac2a0dfdae27cc494415c755012f",
+    "meds/products/spironolactone-aldactone-50mg-x15/index.html": "a900a62f5ace78977741d8275887105a9b4a772835571461ff41eb9d4ce31e99",
+    "meds/products/spironolactone-aldactone-50mg-x450/index.html": "81e196f6651aa008f140889c7676af4b50587f9a08a37c0a195a4e228cf5303e",
+    "meds/products/spironolactone-spiractin-100mg-x100/index.html": "a1fc108f3dce75ecd2b16da981c84b8402faf84f285fffe1aac418d4ca553c04",
+    "meds/products/spironolactone-spiractin-25mg-x100/index.html": "3202106142cb16eccc02c275810acda66bf8c6b041099ea9c3d7eb384f58bc30",
+    "meds/products/symphony-labs-estradiol-cypionate-10ml/index.html": "c51e3675b8c7848fdadbe28cdd2f2b1094fd5749d268c6f0662da053b93fcab1",
+    "meds/products/symphony-labs-estradiol-enanthate/index.html": "46200554e9f81e87b9d370080b9fac327090187190c96d84300ef6d7e9962f1f",
+    "meds/products/symphony-labs-estradiol-enanthate-10ml-castor-oil/index.html": "7fffbb205a51530f6d14297fe157858551cc521cba93135e6ecde31bc5bd6243",
+    "meds/products/symphony-labs-estradiol-enanthate-5ml/index.html": "e92edee15a1b9878d36183efaad7490098a3ec6c08f16e5b89baaa16e7cdc82d",
+    "meds/products/symphony-labs-estradiol-spray/index.html": "d887b3446780adf347b8e10395145c9b9e7d80cea3cd799a67f755f83d16a171",
+    "meds/products/symphony-labs-estradiol-undecylate-10ml/index.html": "9c0c74e1d7dbd28a7bc83903467ca6a46a9bfd5c8a18301592c41d8295643ca5",
+    "meds/products/symphony-labs-estradiol-undecylate-5ml/index.html": "41c41dd9bd086202791229ad3e1038782cee97edc50d7ea0cec99bdc94c52e49",
+    "meds/products/symphony-labs-estradiol-valerate-10ml/index.html": "3e314a3490291c32f7cb4aaa4eb5036684ee2d23f5f147ef30d47e42e547dae1",
     "qr-codes/index.html": "49cfefe77dedbadb7de003576423ae29a3019f7832ea1d28b23a42b2ff7c3080",
     "rebrand/index.html": "053c91b1331ea68ab65cd8a4c5df3087d22f44bfbff816891999ab0a6888b707",
     "resources/index.html": "a7c67a98a82c59710d6704d58fcb008d346bb5ac3e974dde5bf019f85e6e35d1",
@@ -6784,59 +6784,59 @@
     "static/js/theme.fc14c8d511c2.js": "26d1e07d1791b02a50eb051826a5b91c3f508fb554471ce234841e51d341241c",
     "static/meds/css/stockchart.7ef8448fb108.css": "ff546387d1c5a15899ab19c3240783866dde3ebcf21b55307f4c57161b7b239e",
     "static/meds/js/pricechart.c83941d8d4cc.js": "4597ad6a51dd418ba409d31075eef54c6ff22e86e17a76c0153c9c1b2e4b9f74",
-    "stores/4nrx-pharmacy-uk/index.html": "1879e4ee106c36f05cae7cf0e6320d62f1c53b54a42bc66609e432179a6ff4dc",
-    "stores/4nrx-pharmacy-uk/reviews/index.html": "5f64d920318098d15a2508a7446501382f895f38926ab1c2e4195ec91c55ccb0",
+    "stores/4nrx-pharmacy-uk/index.html": "865d000738285699641a38129c56ccfbf702d28b7efccf7e12989d370fbe8a8d",
+    "stores/4nrx-pharmacy-uk/reviews/index.html": "6855118757f79cc5a2f8e6ae2ad941d3e811f977613c9ce9f3e846853b682c3b",
     "stores/aipctshop/index.html": "9847c5432088dcddb0fb035fd25e3a31312c2113cfe326dd341d6a74af1fea8b",
-    "stores/aipctshop/reviews/index.html": "c4f5fe553822c1855fbfae0be58fe72e99730d6688115dbb4f5397888973fb23",
+    "stores/aipctshop/reviews/index.html": "f70fbefd15624177f6af44fc4858a1dd5694599978cc97c337b1533e0e6daf70",
     "stores/allie-s-hrt/index.html": "6f23117e723a38942fba7f70395db50f2204c0a7ecd676fac2ec3dadeb9f15cd",
-    "stores/allie-s-hrt/reviews/index.html": "0440c707fa1906587cfe3cda8eee5ade6972ffa2b14f93789b721ab5d6bf918c",
-    "stores/astrovials/index.html": "3a2afc4a2ad3237381691452bb5b1ae1fcf0bef5c0f4fa6ba9eb2b0b421d0065",
-    "stores/astrovials/reviews/index.html": "53ab71ec27cbd1739c6e7a9bbbd446983365e54880cf2324bb612dc5f9a3ede9",
-    "stores/calyx-labs/index.html": "d48947488124505fac5a4513a6faee07220c519ed2403fe9cb6ad743c1e20823",
-    "stores/calyx-labs/reviews/index.html": "dd61e9d72cadb80020eb3f6e0def04323f29357bcca7baf1db546133bf79d825",
+    "stores/allie-s-hrt/reviews/index.html": "8f58cd826b1bcdd1257df66261b477360fe5b1f795e7383a7a513ab7bccaceb0",
+    "stores/astrovials/index.html": "fdc8a9f62bb40d46574b5dba7160022b7d134112b6192f467b2e33975d6f6797",
+    "stores/astrovials/reviews/index.html": "4fd8c6580df2c803d25bdbe8b73bd35b6eea219c4c47cbcad40b4be7c8aedf9d",
+    "stores/calyx-labs/index.html": "38fe952ead89a34e0e7edfbdbc1e6f50767d6eeaa92b40d2d7de9ec62f51c8ff",
+    "stores/calyx-labs/reviews/index.html": "f05903faf5452e3425e31cd8b3b9ed10a9e113b44e949af66f2fb57ebec6dc7b",
     "stores/celestial-hrt/index.html": "0f8cdc773d0d51d4832d4c3ad7d12214fb77b46b7d30f8f99508d4f56c0f376a",
-    "stores/celestial-hrt/reviews/index.html": "08e3375287a95013e0e28845d44cbc87e8b07aeae6d83bd6cd945de4c187ef3b",
+    "stores/celestial-hrt/reviews/index.html": "65a02359f8be483021c9927589462c9b0a5a76a4e940bcb54825edf92f53b4d5",
     "stores/dashpct/index.html": "e633315bcffa74f68a65510fe25d82589d4e564cffe82e1e1925736b73e581a4",
-    "stores/dashpct/reviews/index.html": "217815a9c9ad71c0cc1dfcc87b0ead27c8aff35e335e0319e9965825a3eb06e2",
-    "stores/estrapen/index.html": "a94717d7cc627949188973abff56d8e4a2c609ee2ee77cc6082ba9b34dd1e95d",
-    "stores/estrapen/reviews/index.html": "056efce63ec5e8a6f9aee4cee837ce70cefcc54d94446eeec60a2f5ad8d5d1c2",
-    "stores/felicitas/index.html": "5bdefa4ecb1d2b63f3dc4db8a33cb96a0e5da9ad0f0e83ec2ed203e2a02d5fd6",
-    "stores/felicitas/reviews/index.html": "c6d9f69ee0d9e592abc1b410aba46a5144628251f8790d51afbb2c4bb4db7de2",
+    "stores/dashpct/reviews/index.html": "9534eaeedcd32753e787f70aecb26c4aa0ebdb32ddfd2b4d2c7e7549117914b1",
+    "stores/estrapen/index.html": "72a212b065b45522a430803703c0fa7a323dca3efd602efb111cbb724c997006",
+    "stores/estrapen/reviews/index.html": "5f2f1e2201efd241e88d3386ec30e6854030ea75ede561cb3ae4649214ae5dc6",
+    "stores/felicitas/index.html": "3b294abe3ee3bcb00973e00868270f62069eff3a8797e4cb9edcb97456e59fc2",
+    "stores/felicitas/reviews/index.html": "3ddd0d7819061919674b1dc2ca642289104627163c9140966222477fab4bf751",
     "stores/girlpotion/index.html": "89e0a6e5ad524074d8efe07639fdd39719e175f4e28fcda8b0d1eee0e6aa972b",
-    "stores/girlpotion/reviews/index.html": "7abb117924b6ea2be5436e74fcedb89283b21d6e0e3319d50e61fff932f8a8fa",
-    "stores/halcyon-diy/index.html": "c6c13069063a73979c0c03ef38d85a1f1d5f1a9753bf4a9a9d9cecc5e7d043bf",
-    "stores/halcyon-diy/reviews/index.html": "d9ec7125c4a406cce52552453a1425c3c361108c0b161486638cdb791f68300d",
-    "stores/hera-hrt/index.html": "d99ee0d7c5335f081a72e712e63196547cc7076f217f4b6b865cbd54314bd08f",
-    "stores/hera-hrt/reviews/index.html": "cc26f9a5b149dcdf9f368a9e169162468d5b92d89d0fbd7bcf651daae2aaa607",
-    "stores/inhouse-pharmacy/index.html": "a9453312cd00daa1c767df406a1d2ad8dd0ba6b3adcdf3e2f78389aff981c47c",
-    "stores/inhouse-pharmacy/reviews/index.html": "9590fdafb05c0fce685ac896491e3073fad2e9a32febd5d97eeccdcbbcf62a47",
-    "stores/otokonoko-pharmacy/index.html": "7b76131cde5ee1fa64c4e03988288c2f74e22005bd6b26d1050f29672f40034a",
-    "stores/otokonoko-pharmacy/reviews/index.html": "4f613a6471376de81bf8b420dfe5372e8d08fba47460f01c9ec60f68adfa4423",
+    "stores/girlpotion/reviews/index.html": "86081956faa21e0567fdc6112170b75e626911380e69165f36e364ecfafa2ea6",
+    "stores/halcyon-diy/index.html": "210a3b195e8e097eb8e709b182f5c66f91cb4935854141d890fd84f4ed67797f",
+    "stores/halcyon-diy/reviews/index.html": "7de50585c2df1cc279b6c16753327eec2b733a4a061755fa6847e501e043b390",
+    "stores/hera-hrt/index.html": "a1aea54e8c7157f2a9c552ad346895af6413dd27c661e79811d7819d7f4151c1",
+    "stores/hera-hrt/reviews/index.html": "158ad1ab0126ad0e6dd6bc6d86c772ad6a242c6141a6c80d04a40f941c2e08b2",
+    "stores/inhouse-pharmacy/index.html": "2aaa54f47c9c3d6e74a159bcdd76b2932660a22399e8c0c705603e5edc29a39d",
+    "stores/inhouse-pharmacy/reviews/index.html": "3e81cf31ad64be414c0f063822e876ce42477f6eb983b79427093d12f6393d22",
+    "stores/otokonoko-pharmacy/index.html": "35c146e042cd89dbe376e2ea61725bf9e89002e69c223ce23cd1219a9a8d602d",
+    "stores/otokonoko-pharmacy/reviews/index.html": "8105d780754a28cd996bc3cf890425681231033c10574b0faed504b4a5c8ad13",
     "stores/panacea-pharma/index.html": "fafa647b87f997ef4b52c7f79a7065b2412c478a72da42aea3a193acd9312fb4",
-    "stores/panacea-pharma/reviews/index.html": "b535d168656199143a879fa2523c9cc6319297be669cd2d485cf267edd4f2b27",
-    "stores/pawsnax/index.html": "e2a16eb2fbce3772e82d4c7f5f00660eed81d30e5e5a42967f7fc4938a7e27e3",
-    "stores/pawsnax/reviews/index.html": "f417346884a7d5cfb13ad39cd56543310639f81fb34640c4491b0da654fb2fc1",
-    "stores/proleta-hrt/index.html": "9e629c95e08184ee2d55d51e2f0eae7b28233fd35d62bfcd52b3abba954ce22b",
-    "stores/proleta-hrt/reviews/index.html": "23415ce4c53fe537ced7fd7f0fe91940e43c693d255a87f66fa643ae802cad1e",
+    "stores/panacea-pharma/reviews/index.html": "966445e51cdb5c40adc6fbaf2a36ebb00c2786fe91a3d95d3c65a077a28730eb",
+    "stores/pawsnax/index.html": "82c84c819905bffc4590d999d66f53d61b4cebf3c93dc6b12b41faa384e74b3b",
+    "stores/pawsnax/reviews/index.html": "069c0c81e743ffe6eb39315214de95f18d2605b9dc9c0dfa5be63f5c33b6fcf2",
+    "stores/proleta-hrt/index.html": "a1b64cdf07d1daa504b31c4fbc8ad2f5d2ce1e50b87d4dc44942e643c7a5b358",
+    "stores/proleta-hrt/reviews/index.html": "a95127c04ed4e11903b2bfe436dc7813e115c8c9de5b07289fa7d2f4e5fc2ecf",
     "stores/rxaisle/index.html": "d15c0fb408c541c68262b6904d023a54209e4609440542a3b2cb60279d373cae",
-    "stores/rxaisle/reviews/index.html": "86abdc466b950a115e2640d375545aa88a28b85d6d2010698f145c4de8965a4d",
-    "stores/serapharma/index.html": "ee5a8ce80be117058f3cc79f56b526862105e1cbe44512a654f6609763d0bbe1",
-    "stores/serapharma/reviews/index.html": "15b7e60ac8d7aae6b0b9f5346cd443e527aecfbf23e3ee594b9044cdabbbc691",
+    "stores/rxaisle/reviews/index.html": "de836982267e101b0b92fbf91aba644c894761f6e9cd016eb68568d43efae2a0",
+    "stores/serapharma/index.html": "a69640ef3c61c1ca8a56e35b43241c60f944b556cf2741eb89e0b434bcf219b5",
+    "stores/serapharma/reviews/index.html": "df3325f4e731197021e23e4d07f1c3ebf67ed248d8ef47d8a8f84abdf3dd0628",
     "stores/silhouette-beauty/index.html": "d353529493dec8b67190755d1ec4715afc1b01457787080ae610d09b4a89d05a",
-    "stores/silhouette-beauty/reviews/index.html": "de91b633064fc944570c51f0cfa77b8ddc94a63700828d8ccd5d0dadb7f63ee7",
+    "stores/silhouette-beauty/reviews/index.html": "5c2178a8609301560762c24d13d0a1518431876d0f1c11018c60eb7c6f016bed",
     "stores/silvermaple-labs.html": "e65ccf1ca8772b51fcaa4f4a8e2bdc1892168d48806dd6ddc216c456f0105286",
-    "stores/symphony-labs/index.html": "655cce79f9ade68b01e02cc5b9540f1f8392a6e15366985ffc3d4b734cebd426",
-    "stores/symphony-labs/reviews/index.html": "806f2dc695ec93dbdbfd846c6fa76138c417b77ca8374f142fa62eb8c4bfbc04",
+    "stores/symphony-labs/index.html": "e55c810846484314b92afd50848b607c7868b7f8a0308561945f9915eaf597e6",
+    "stores/symphony-labs/reviews/index.html": "d62010be51bd32cdcafd85c17a2f5140f0eb77ec601d3a7a134172dbf3036d82",
     "stores/united-pharmacies-nl/index.html": "6365ccaef7bcd86818bbc57c5cd24de68d85a31b604b7637a8f8b5dbcbe1349e",
-    "stores/united-pharmacies-nl/reviews/index.html": "1469efa0af7c2e7609237c58ded8e612ec5271106c1dbf34acc5ab68ec4b3fb3",
+    "stores/united-pharmacies-nl/reviews/index.html": "66738fe74240b55fb168c374a682401d5ad57651cc952f2ddade32d118e78228",
     "stores/united-pharmacies-uk/index.html": "3646ce8b350b24af3bb41aae1a396338ce3b52fc55001f24656f3bf03fa52c3f",
-    "stores/united-pharmacies-uk/reviews/index.html": "b7336e7c5a05c06c7c0e4de0f4df1cf2f74cac83878e0269e12c6d33155424f7",
-    "stores/united-pharmacies-us/index.html": "bb6055a11cca5b4c6a1f2e5a2032afcd1f7e318977f528f19660c81530b177de",
-    "stores/united-pharmacies-us/reviews/index.html": "215e91c3cf8af232d6a2d746189cd41917b6fb2dd4b9d20dce1609c46dc1ce52",
+    "stores/united-pharmacies-uk/reviews/index.html": "c0f553cd144203c2d00dec43dc206d649b8bcb7cae8e6a7fc306f503ccdacf09",
+    "stores/united-pharmacies-us/index.html": "8553a28dee0ee705ef27ef1b3d9ccdb4ca9143429db994948849de31e84a76b9",
+    "stores/united-pharmacies-us/reviews/index.html": "dbecd28e00296f373b9684aaefa4158fa0d80e4eeba04bd8535c29bca349690d",
     "stores/vanna-pharma/index.html": "ec5c3e3b2cf6a839241b5a3c83fe5fd0d5016860a7605e6b6880bc0abdcedb9f",
-    "stores/vanna-pharma/reviews/index.html": "162bfff4b164161ab94d729972e50cf4365e8582305c7d9c5f922d311777b5df",
+    "stores/vanna-pharma/reviews/index.html": "502d7af007dd6782587b107261dcc37c916f28a7d839bb1575b2da76c22194ab",
     "stores/voix-celeste/index.html": "581d5ca9d2e669a7a2e0817318f246d7c1d86952f0caba5f9a774acc1fd55a42",
-    "stores/voix-celeste/reviews/index.html": "9422569f6da46d8906241eaf8ec751d8ab55a98a24edb5847eca5979afbaeed6",
+    "stores/voix-celeste/reviews/index.html": "ab3afad4aa369fba7216b3ab187eafb6fc52b4cc03082b5948f2f41d11a84229",
     "transfem-hrt-guide/index.html": "74901d53eb049c369dd8960929534830c8d2ffef1b2867623fdd6493cd14a20f"
   }
 }
