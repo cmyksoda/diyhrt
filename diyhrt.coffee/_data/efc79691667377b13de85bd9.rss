@@ -6,8 +6,80 @@
     <description>restocks and sellouts from the diy hrt vendors diyhrt.coffee watches</description>
     <language>en</language>
     <ttl>5</ttl>
-    <lastBuildDate>Tue, 24 Nov 2026 02:32:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:37 +0000</lastBuildDate>
     <atom:link href="https://diyhrt.coffee/api/v1/feed/stock.rss" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>back in stock: Estradiol Undecylate 40mg/mL · Calyx Labs (CA)</title>
+      <link>https://calyxlabs.cc/</link>
+      <description>Estradiol Undecylate 40mg/mL at Calyx Labs, ships to CA. CA$125.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40566169</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:37 +0000</pubDate>
+      <category>Calyx Labs</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Enanthate 40mg/mL · Calyx Labs (CA)</title>
+      <link>https://calyxlabs.cc/</link>
+      <description>Estradiol Enanthate 40mg/mL at Calyx Labs, ships to CA. CA$95.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40566077</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:22 +0000</pubDate>
+      <category>Calyx Labs</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Valerate 40mg/mL · Calyx Labs (CA)</title>
+      <link>https://calyxlabs.cc/</link>
+      <description>Estradiol Valerate 40mg/mL at Calyx Labs, ships to CA. CA$95.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40566015</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:10 +0000</pubDate>
+      <category>Calyx Labs</category>
+    </item>
+    <item>
+      <title>back in stock: Bicalutamide 50mg · Otokonoko (INTL)</title>
+      <link>https://otkph.am/shop/</link>
+      <description>Bicalutamide 50mg at Otokonoko, ships to INTL. $50.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40447435</guid>
+      <pubDate>Fri, 04 Dec 2026 00:27:50 +0000</pubDate>
+      <category>Otokonoko</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Valerate · Otokonoko (INTL)</title>
+      <link>https://otkph.am/shop/</link>
+      <description>Estradiol Valerate at Otokonoko, ships to INTL. $65.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40447367</guid>
+      <pubDate>Fri, 04 Dec 2026 00:27:35 +0000</pubDate>
+      <category>Otokonoko</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol cypionate · Otokonoko (INTL)</title>
+      <link>https://otkph.am/shop/</link>
+      <description>Estradiol cypionate at Otokonoko, ships to INTL. $85.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40447365</guid>
+      <pubDate>Fri, 04 Dec 2026 00:27:35 +0000</pubDate>
+      <category>Otokonoko</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol enanthate · Otokonoko (INTL)</title>
+      <link>https://otkph.am/shop/</link>
+      <description>Estradiol enanthate at Otokonoko, ships to INTL. $75.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40447366</guid>
+      <pubDate>Fri, 04 Dec 2026 00:27:35 +0000</pubDate>
+      <category>Otokonoko</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Enanthate · Halcyon (INTL)</title>
+      <link>https://halcyon.diy/</link>
+      <description>Estradiol Enanthate at Halcyon, ships to INTL. CA$85.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-40425996</guid>
+      <pubDate>Thu, 03 Dec 2026 23:16:40 +0000</pubDate>
+      <category>Halcyon</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Enanthate · Aurelia (US)</title>
+      <link>https://aureliahrt.com/storefront/products/</link>
+      <description>Estradiol Enanthate at Aurelia, ships to US. $48.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-39416774</guid>
+      <pubDate>Tue, 01 Dec 2026 14:12:34 +0000</pubDate>
+      <category>Aurelia</category>
+    </item>
     <item>
       <title>back in stock: Progesterone Transdermal Spray 30mg/mL 120mL · PawSnax (US)</title>
       <link>https://pawsnax.cc/shop/</link>
@@ -31,14 +103,6 @@
       <guid isPermaLink="false">diyhrt-stock-35835895</guid>
       <pubDate>Sun, 22 Nov 2026 23:57:20 +0000</pubDate>
       <category>Symphony Labs</category>
-    </item>
-    <item>
-      <title>back in stock: Estradiol Enanthate · Aurelia (US)</title>
-      <link>https://aureliahrt.com/storefront/products/</link>
-      <description>Estradiol Enanthate at Aurelia, ships to US. $48.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-35071265</guid>
-      <pubDate>Fri, 20 Nov 2026 09:49:49 +0000</pubDate>
-      <category>Aurelia</category>
     </item>
     <item>
       <title>back in stock: Estradiol Transdermal Spray 7mg/mL 120mL · PawSnax (US)</title>
@@ -81,14 +145,6 @@
       <category>Hera</category>
     </item>
     <item>
-      <title>back in stock: Estradiol Cypionate · Hera (US)</title>
-      <link>https://herahrt.com/shop/</link>
-      <description>Estradiol Cypionate at Hera, ships to US. $65.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-23757205</guid>
-      <pubDate>Tue, 20 Oct 2026 05:19:02 +0000</pubDate>
-      <category>Hera</category>
-    </item>
-    <item>
       <title>back in stock: Estradiol Undecylate · Hera (US)</title>
       <link>https://herahrt.com/shop/</link>
       <description>Estradiol Undecylate at Hera, ships to US. $80.00.</description>
@@ -97,11 +153,11 @@
       <category>Hera</category>
     </item>
     <item>
-      <title>back in stock: Estradiol Valerate · Hera (US)</title>
+      <title>back in stock: Estradiol Cypionate · Hera (US)</title>
       <link>https://herahrt.com/shop/</link>
-      <description>Estradiol Valerate at Hera, ships to US. $55.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-23757160</guid>
-      <pubDate>Tue, 20 Oct 2026 05:18:32 +0000</pubDate>
+      <description>Estradiol Cypionate at Hera, ships to US. $65.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-23757205</guid>
+      <pubDate>Tue, 20 Oct 2026 05:19:02 +0000</pubDate>
       <category>Hera</category>
     </item>
   </channel>
