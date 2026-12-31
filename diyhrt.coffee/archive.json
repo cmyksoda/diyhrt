@@ -1,6 +1,6 @@
 {
   "source": "https://diyhrt.coffee/",
-  "captured": "2026-12-24",
+  "captured": "2026-12-31",
   "pages": {
     "https://diyhrt.coffee/": "/diyhrt.coffee/",
     "https://diyhrt.coffee/about": "/diyhrt.coffee/about/",
@@ -647,12 +647,6 @@
       "type": "application/javascript; charset=UTF-8",
       "location": null
     },
-    "https://diyhrt.coffee/counter/midnight/8.png": {
-      "path": "/diyhrt.coffee/counter/midnight/8.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
     "https://diyhrt.coffee/_next/static/chunks/app/vendors/page-f2a5e44cb4effb59.js": {
       "path": "/diyhrt.coffee/_next/static/chunks/app/vendors/page-f2a5e44cb4effb59.js",
       "status": 200,
@@ -815,18 +809,6 @@
       "type": "application/json",
       "location": null
     },
-    "https://diyhrt.coffee/counter/christmas/1.png": {
-      "path": "/diyhrt.coffee/counter/christmas/1.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
-    "https://diyhrt.coffee/mascot/christmas.png": {
-      "path": "/diyhrt.coffee/mascot/christmas.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
     "https://diyhrt.coffee/counter/christmas/9.png": {
       "path": "/diyhrt.coffee/counter/christmas/9.png",
       "status": 200,
@@ -839,8 +821,14 @@
       "type": "image/png",
       "location": null
     },
-    "https://diyhrt.coffee/counter/christmas/8.png": {
-      "path": "/diyhrt.coffee/counter/christmas/8.png",
+    "https://diyhrt.coffee/counter/christmas/1.png": {
+      "path": "/diyhrt.coffee/counter/christmas/1.png",
+      "status": 200,
+      "type": "image/png",
+      "location": null
+    },
+    "https://diyhrt.coffee/mascot/christmas.png": {
+      "path": "/diyhrt.coffee/mascot/christmas.png",
       "status": 200,
       "type": "image/png",
       "location": null
@@ -875,32 +863,8 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://forum.diyhrt.coffee/logo.png": {
-      "path": "/diyhrt.coffee/_data/989bff732f76eeb0c077f0dc.png",
-      "status": 200,
-      "type": "image/png",
-      "location": null
-    },
     "https://forum.diyhrt.coffee/_next/static/chunks/webpack-909893268911f148.js": {
       "path": "/diyhrt.coffee/forum/_next/static/chunks/webpack-909893268911f148.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/css/660fe6101008e8bb.css": {
-      "path": "/diyhrt.coffee/forum/_next/static/css/660fe6101008e8bb.css",
-      "status": 200,
-      "type": "text/css; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/css/d2fca5dd0c7cafd8.css": {
-      "path": "/diyhrt.coffee/forum/_next/static/css/d2fca5dd0c7cafd8.css",
-      "status": 200,
-      "type": "text/css; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/1255-b28ea36bf0cdbd65.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -911,20 +875,26 @@
       "type": "application/javascript; charset=UTF-8",
       "location": null
     },
+    "https://forum.diyhrt.coffee/_next/static/css/d2fca5dd0c7cafd8.css": {
+      "path": "/diyhrt.coffee/forum/_next/static/css/d2fca5dd0c7cafd8.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/css/660fe6101008e8bb.css": {
+      "path": "/diyhrt.coffee/forum/_next/static/css/660fe6101008e8bb.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/1255-b28ea36bf0cdbd65.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
     "https://forum.diyhrt.coffee/_next/static/chunks/app/global-error-c3bbf5f0205d2d32.js": {
       "path": "/diyhrt.coffee/forum/_next/static/chunks/app/global-error-c3bbf5f0205d2d32.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/3809-625307301839ad3d.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/3809-625307301839ad3d.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/app/error-c422de822dc601ec.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/error-c422de822dc601ec.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -941,32 +911,8 @@
       "type": "application/javascript; charset=UTF-8",
       "location": null
     },
-    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/layout-41790b5fef18d3d9.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/layout-41790b5fef18d3d9.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/app/layout-8c347d72c20d84c0.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/layout-8c347d72c20d84c0.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/main-app-08607c612937c180.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/main-app-08607c612937c180.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/%5B...missing%5D/page-635864c63f55c34f.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/%5B...missing%5D/page-635864c63f55c34f.js",
-      "status": 200,
-      "type": "application/javascript; charset=UTF-8",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/error-753cdf0a6f0bc976.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/error-753cdf0a6f0bc976.js",
+    "https://forum.diyhrt.coffee/_next/static/chunks/3809-625307301839ad3d.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/3809-625307301839ad3d.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -977,8 +923,44 @@
       "type": "application/javascript; charset=UTF-8",
       "location": null
     },
+    "https://forum.diyhrt.coffee/_next/static/chunks/app/layout-8c347d72c20d84c0.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/layout-8c347d72c20d84c0.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/app/error-c422de822dc601ec.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/error-c422de822dc601ec.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/%5B...missing%5D/page-635864c63f55c34f.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/%5B...missing%5D/page-635864c63f55c34f.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
     "https://forum.diyhrt.coffee/_next/static/chunks/1395-16a226fc3a08a79d.js": {
       "path": "/diyhrt.coffee/forum/_next/static/chunks/1395-16a226fc3a08a79d.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/error-753cdf0a6f0bc976.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/error-753cdf0a6f0bc976.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/main-app-08607c612937c180.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/main-app-08607c612937c180.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/chunks/app/forum/layout-41790b5fef18d3d9.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/app/forum/layout-41790b5fef18d3d9.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -987,6 +969,12 @@
       "path": "/diyhrt.coffee/forum/api/forum/me/account.json",
       "status": 200,
       "type": "application/json",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/logo.png": {
+      "path": "/diyhrt.coffee/_data/989bff732f76eeb0c077f0dc.png",
+      "status": 200,
+      "type": "image/png",
       "location": null
     },
     "https://forum.diyhrt.coffee/christmas-header-bg.gif": {
@@ -1001,14 +989,8 @@
       "type": "image/gif",
       "location": null
     },
-    "https://forum.diyhrt.coffee/_next/static/media/iconfont.874808cc.woff2": {
-      "path": "/diyhrt.coffee/_next/static/media/iconfont.874808cc.woff2",
-      "status": 200,
-      "type": "font/woff2",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/_next/static/media/b7bd7951037de757-s.p.woff2": {
-      "path": "/diyhrt.coffee/_next/static/media/b7bd7951037de757-s.p.woff2",
+    "https://forum.diyhrt.coffee/_next/static/media/cdec7fa3927eb560-s.p.woff2": {
+      "path": "/diyhrt.coffee/_next/static/media/cdec7fa3927eb560-s.p.woff2",
       "status": 200,
       "type": "font/woff2",
       "location": null
@@ -1019,14 +1001,20 @@
       "type": "font/woff2",
       "location": null
     },
-    "https://forum.diyhrt.coffee/_next/static/media/cdec7fa3927eb560-s.p.woff2": {
-      "path": "/diyhrt.coffee/_next/static/media/cdec7fa3927eb560-s.p.woff2",
+    "https://forum.diyhrt.coffee/_next/static/media/b7bd7951037de757-s.p.woff2": {
+      "path": "/diyhrt.coffee/_next/static/media/b7bd7951037de757-s.p.woff2",
       "status": 200,
       "type": "font/woff2",
       "location": null
     },
     "https://forum.diyhrt.coffee/_next/static/media/af5dd2b5d3f396f3-s.p.woff2": {
       "path": "/diyhrt.coffee/_next/static/media/af5dd2b5d3f396f3-s.p.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/_next/static/media/iconfont.874808cc.woff2": {
+      "path": "/diyhrt.coffee/_next/static/media/iconfont.874808cc.woff2",
       "status": 200,
       "type": "font/woff2",
       "location": null
@@ -1079,8 +1067,8 @@
       "type": "text/html; charset=utf-8",
       "location": null
     },
-    "https://forum.diyhrt.coffee/_next/static/chunks/443-eb53fa3a74bc8e43.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/443-eb53fa3a74bc8e43.js",
+    "https://forum.diyhrt.coffee/_next/static/chunks/9430-5ae0df0381ffa2f7.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/9430-5ae0df0381ffa2f7.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -1091,8 +1079,8 @@
       "type": "application/javascript; charset=UTF-8",
       "location": null
     },
-    "https://forum.diyhrt.coffee/_next/static/chunks/9430-5ae0df0381ffa2f7.js": {
-      "path": "/diyhrt.coffee/forum/_next/static/chunks/9430-5ae0df0381ffa2f7.js",
+    "https://forum.diyhrt.coffee/_next/static/chunks/443-eb53fa3a74bc8e43.js": {
+      "path": "/diyhrt.coffee/forum/_next/static/chunks/443-eb53fa3a74bc8e43.js",
       "status": 200,
       "type": "application/javascript; charset=UTF-8",
       "location": null
@@ -1399,6 +1387,12 @@
     },
     "https://diyhrt.coffee/counter/midnight/7.png": {
       "path": "/diyhrt.coffee/counter/midnight/7.png",
+      "status": 200,
+      "type": "image/png",
+      "location": null
+    },
+    "https://diyhrt.coffee/counter/midnight/8.png": {
+      "path": "/diyhrt.coffee/counter/midnight/8.png",
       "status": 200,
       "type": "image/png",
       "location": null
@@ -2807,6 +2801,96 @@
       "type": "image/png",
       "location": null
     },
+    "https://forum.diyhrt.coffee/site-bg.gif": {
+      "path": "/diyhrt.coffee/site-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/header-bg.gif": {
+      "path": "/diyhrt.coffee/header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/summer-bg.gif": {
+      "path": "/diyhrt.coffee/summer-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/summer-header-bg.gif": {
+      "path": "/diyhrt.coffee/summer-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/turquoise-bg.gif": {
+      "path": "/diyhrt.coffee/turquoise-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/turquoise-header-bg.gif": {
+      "path": "/diyhrt.coffee/turquoise-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/crimson-bg.gif": {
+      "path": "/diyhrt.coffee/crimson-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/crimson-header-bg.gif": {
+      "path": "/diyhrt.coffee/crimson-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/sakura-bg.gif": {
+      "path": "/diyhrt.coffee/sakura-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/green-bg.gif": {
+      "path": "/diyhrt.coffee/green-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/green-header-bg.gif": {
+      "path": "/diyhrt.coffee/green-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/paper-snow-bg.gif": {
+      "path": "/diyhrt.coffee/paper-snow-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/paper-snow-header-bg.gif": {
+      "path": "/diyhrt.coffee/paper-snow-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/noir-bg.gif": {
+      "path": "/diyhrt.coffee/noir-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
+    "https://forum.diyhrt.coffee/noir-header-bg.gif": {
+      "path": "/diyhrt.coffee/noir-header-bg.gif",
+      "status": 200,
+      "type": "image/gif",
+      "location": null
+    },
     "https://forum.diyhrt.coffee/_next/static/media/751eccb0decf5e18-s.woff2": {
       "path": "/diyhrt.coffee/_next/static/media/751eccb0decf5e18-s.woff2",
       "status": 200,
@@ -2931,96 +3015,6 @@
       "path": "/diyhrt.coffee/_next/static/media/iconfont.a8967455.svg",
       "status": 200,
       "type": "image/svg+xml",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/site-bg.gif": {
-      "path": "/diyhrt.coffee/site-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/header-bg.gif": {
-      "path": "/diyhrt.coffee/header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/summer-bg.gif": {
-      "path": "/diyhrt.coffee/summer-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/summer-header-bg.gif": {
-      "path": "/diyhrt.coffee/summer-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/turquoise-bg.gif": {
-      "path": "/diyhrt.coffee/turquoise-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/turquoise-header-bg.gif": {
-      "path": "/diyhrt.coffee/turquoise-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/crimson-bg.gif": {
-      "path": "/diyhrt.coffee/crimson-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/crimson-header-bg.gif": {
-      "path": "/diyhrt.coffee/crimson-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/sakura-bg.gif": {
-      "path": "/diyhrt.coffee/sakura-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/green-bg.gif": {
-      "path": "/diyhrt.coffee/green-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/green-header-bg.gif": {
-      "path": "/diyhrt.coffee/green-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/paper-snow-bg.gif": {
-      "path": "/diyhrt.coffee/paper-snow-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/paper-snow-header-bg.gif": {
-      "path": "/diyhrt.coffee/paper-snow-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/noir-bg.gif": {
-      "path": "/diyhrt.coffee/noir-bg.gif",
-      "status": 200,
-      "type": "image/gif",
-      "location": null
-    },
-    "https://forum.diyhrt.coffee/noir-header-bg.gif": {
-      "path": "/diyhrt.coffee/noir-header-bg.gif",
-      "status": 200,
-      "type": "image/gif",
       "location": null
     },
     "https://discord.com/assets/f7d0845b63d81c46.svg": {
@@ -3525,7 +3519,7 @@
     "_assets/44a33861e47ddf36bdcba1fd.woff2": "56ecd53359aeb2216d80b05f69416297e277423883987093acd0599454d9e8eb",
     "_assets/44e782286e3a8903f8739f93.svg": "13afccd07c1a5daeb0f6b2bf3620484ed357e8355e615286d422bd864fb357ad",
     "_assets/4592863669f8c015c82bdbd0.js": "2bbc6fa99bac73d188e8d6e729f05e74628c62f76754d5e1d4a8ec5835d7a064",
-    "_assets/48cfc9d6a57b1460f0ad51ed.html": "b4a94f258cdc394678b98cef88bf15a0667aaadd67cff342ebb5c7061248838c",
+    "_assets/48cfc9d6a57b1460f0ad51ed.html": "94510c413d8f8f267d9dc653db30120d0cfef259cfce85965cc22e071b6f42a7",
     "_assets/4922fba70722b18670999780.js": "a7701730a3b10fd23d3ca60f5a5b0470e3b44183a43c858ed810566f5b3fa532",
     "_assets/4be74e77d2f29746d8a3f48f.js": "dd809aeec1ca1a52b8728dd4691b818a3542161ea9d82b60402cedf197dee711",
     "_assets/4d61e1fb9f43f03a0815ba53.js": "777dbfc5593e1bc0518bf1d61b07a93425e3dae165cc8e0d9259126072da1062",
@@ -3678,37 +3672,37 @@
     "_assets/fc4e1c313794e37ade404acf.woff2": "a01e7e8a17bec67b8d18d274976f56d9ceb7c71334698f4a06921838742fd764",
     "_assets/ff4ec2481eb1889a1359c431.woff2": "34f6055abb787031bfd018d6076b1119e265266df9bdc0b2ddf7d21b16429262",
     "_assets/ff645cb1e8820b95091e1493.css": "985d5b7e0f771078a800b153e6428efced2ac5d336b76c3aed9a8908983daa55",
-    "_data/11a47f63bb7a87f58afd5665.htc": "e194e21b9b5a56a13f679b616587ae48c0c5deb4014f0fe76336cd0f03c3166e",
-    "_data/1d8acb488f65225c2731382e.htc": "1f47062cafb160112b59924717f3e4c1b25ebbe2a757b4649c1976b386425347",
-    "_data/24e32b904c4e73fdbe48e82c.htc": "ec4015967e08b6f29862fafd2493f3633b03d3091512c7ac83ab59302f5c91b4",
-    "_data/37f168fafdd5d48f12874b99.json": "47d0976c39eaf4d18c836aabd477270df65a289ab01cdc1666a84f3cfa4c9f6c",
-    "_data/3a2cda8a1bc574cc0c2db392.htc": "6daf21e03c5c3c3fabea99c4e57ed7fc7f60353c4aa53a782b078eaab63687cb",
-    "_data/3fcf646f9a77196f07474cde.htc": "1c66f31ffa980ad19890888fe0a145b01bcb7d181b95ff72ccc5a94bac08a24e",
-    "_data/40f3471d19ef6f74a4d90f6b.json": "ed88dfb46eb1653438d23b027c6ce5fa0337464798dcafbd4fba5e21a4f2fbed",
-    "_data/419c81fd6f9a7abdd3486e3e.htc": "b12b1b526784f0d6edf18a677a1e5a5ff04d607e2f662269c02d2b07a0d45fc8",
-    "_data/555456106b5974aaf7fc2d05.htc": "5d4de66be87428ee903c8c02f5ac5681d84d8905eebba88c3d56ec49e94d8669",
-    "_data/5ea9cc5614aabc318a5aabde.htc": "5980d49cc5798461f45e1fc15c4375a106ea6bedc15dd3a3a545594ec866a727",
-    "_data/61a3fa95c6992925509a083c.htc": "e61c6ba933afb8c718ff8c72558f21f906f14464ae9b00cede10b059799365c9",
-    "_data/682256788e3b3cdb343b18b8.htc": "f7c1c4253b99a7d2f09f6298de59d5cdeb30416169bc34bca1c972286e1729a7",
-    "_data/685a3da1b003fd0915f7b505.json": "4755d532ecda7b8fb6ae96658f170fb6636381865e11c7eb8999591e3e38242f",
-    "_data/74a5763f646131aad9d79a71.htc": "17199780b759d1b7260667213c50f1dd60fa1b24be7a4ddfb30ffd357771326a",
-    "_data/757b54873732fa5678b18ab8.json": "9aada2dc2c00a6760bbe080dcf52d3f31bab3703bc8c5fbac5790888a5c97b0c",
-    "_data/7980ce3b42b44ace7ab5be7f.htc": "c9d0126b7a1cdda4dbd7805857837a38dd6ca934ee25740543368567f2908efa",
-    "_data/7bf334d2937fb0909df38517.htc": "22f3e94168e78caa7e0bfbfc5cd049a619bb1a63357367cf06a6901f209053b4",
-    "_data/7ce5e7f84c8ccaa095ca10de.htc": "adc991b379dcd3c7512744dce0482161c91f71424cb7cbfb9ba5544e51eb95ce",
-    "_data/830bd10e9ef11dc8199749e2.htc": "e1340bb24923649ecaa0c80f3f2df5dd1bb276286dc041744a86bbf6e5f367ed",
-    "_data/8359fd9e53f75175e8573e31.htc": "bffa6448e470f96be05495fe2924be0fbfa9449f018e5e1c0daf42f23ab1195d",
-    "_data/8e47ef6f2e0c76f42efc3250.htc": "5ae57fdd5d0f49d5d4c3a698624c0907b5aca6e31b17c9dab0d4a21494b75d2e",
+    "_data/11a47f63bb7a87f58afd5665.htc": "9dff6ae46e26c85b6e8186f507b85e8834e1e46b7f74674380312dfe56c5a8ee",
+    "_data/1d8acb488f65225c2731382e.htc": "4a37a425c0d029858cb6c668677d86ea7977f83686ea146de9d1d515402db2a7",
+    "_data/24e32b904c4e73fdbe48e82c.htc": "ce7f980a644e46f6f9625d28bcd277ef34a1e061e62bb54378c5bc62b6b19fc8",
+    "_data/37f168fafdd5d48f12874b99.json": "9684585db2f24c66e36deabd1baaa2234c2acee4030e02da8e6f3505cbacbf02",
+    "_data/3a2cda8a1bc574cc0c2db392.htc": "d7bdf34fd520fa359122905128ec0d19983b574d7673b8cdcba94a02342dd42b",
+    "_data/3fcf646f9a77196f07474cde.htc": "ff200627f34d13cc1ba04ca52a109babac6a26082e98990d00fcf4345d150df0",
+    "_data/40f3471d19ef6f74a4d90f6b.json": "82587f3f50f01c914e2a920ae14ef12dd9eb5efe2beade0149e9635a2f449bee",
+    "_data/419c81fd6f9a7abdd3486e3e.htc": "e0967e53af585d0f7207786355028ded836e9ab1c1742a3e98bab0a4a98ac22f",
+    "_data/555456106b5974aaf7fc2d05.htc": "e8cbc8c5c5017721915f6845943a2ecddad89e2107c654629933aae103dc0666",
+    "_data/5ea9cc5614aabc318a5aabde.htc": "3121ba9b955a85ac97fdd295b0c5678daac2dac9e3a3191a2a88cc708f56e3c4",
+    "_data/61a3fa95c6992925509a083c.htc": "7518d67a165b5134141cc614bc7f3f711fbf92bd11a71bc71298170766f0d3eb",
+    "_data/682256788e3b3cdb343b18b8.htc": "4e8ac823675dce856f0f1237e8b04bf7b3db8d87590e3f53a1dccfa909f237e7",
+    "_data/685a3da1b003fd0915f7b505.json": "204abafaf78cf07a24a1445e82d2a08adb3a8c373f3b1fae269179484854ca25",
+    "_data/74a5763f646131aad9d79a71.htc": "fe20ac1fddc0e3edcd448795a529c3d90d2332b351a5bf738316ad18006878fd",
+    "_data/757b54873732fa5678b18ab8.json": "07989f7559c9597157e31f6473f49b747821de9011b560e6fcd37c6993a791b7",
+    "_data/7980ce3b42b44ace7ab5be7f.htc": "874916a4aa075b3a2a59582007651f05c8113df7389415b1012fa125c1c84fa7",
+    "_data/7bf334d2937fb0909df38517.htc": "0a173e92e66ec597061120e266c156914fd8878c357c55c316d30b3bd6cd0ae8",
+    "_data/7ce5e7f84c8ccaa095ca10de.htc": "fd5aeca603a5a46182d761133d30dbfbd3e2dcb6d0d3f648d7325e0efca63934",
+    "_data/830bd10e9ef11dc8199749e2.htc": "db5ebb7783bed7592e8840b0db608dcbcf07d23a972c00f6bd969e8777c6f428",
+    "_data/8359fd9e53f75175e8573e31.htc": "c855528b0b266d9306dd73c02802866e42c57464ec8d0f508d378acd1f4abe80",
+    "_data/8e47ef6f2e0c76f42efc3250.htc": "dfd0c7cec2fbce4d1077c9f9f2a4bc6a1bffb58fe1f2b77613d3bdd7ad080863",
     "_data/989bff732f76eeb0c077f0dc.png": "98b11fb831341cbdb77cf0aacbabba2f8ed02c86c857f44122a72e3656515d28",
-    "_data/9ca694a1c194e40ed4e59453.htc": "7426780c8d1db14aeeb4d6bd20704d8b0d36364aa0c09e212bd55018e34733d5",
-    "_data/a218eed82295b0f2836fce7e.json": "86d9c7e16d92642db6cec737d9beab264e3d31383f2fa3bb18c943dd4a1c5a8b",
-    "_data/a6f6fa69f9dffef7e40d2155.htc": "57ad08a280cfc446fec944e453aff924dc1159453091db6ea40d5a74bf527ed9",
-    "_data/b24fcdc9bb5ea4c9fd3a4c08.htc": "71e7c30aa930f5db16c2d002ff3c42bc9a2802d0a8013a286451b0edeca9e999",
-    "_data/c42c881659e7977c1e8e743f.htc": "8d437178fb61a13eda7df1f2c317bc61ca13e90daf7e98c0cabfa71a6fe9e729",
-    "_data/dd2871204398bd83f9a826a9.htc": "4fe2fab9f263e13cd5a061317d2a3e7aeec4a68660d171ad5c554979f279361d",
-    "_data/ed96f37c56b6983b4fbd1a9b.htc": "cea4e572dd2cec406ba0fc3f0252d7150be5eb4d73cf31b0cc771939d49685ae",
-    "_data/efc79691667377b13de85bd9.rss": "88857d91193a41baec3b4b17ffd8e51a3d70b55ebd0e9a6bea41252b6cd0b9aa",
-    "_mirror/resources.js": "33def48f369d4a3ce7eb8eeeec481e234400899d69f338789bab60c8e4ff14dc",
+    "_data/9ca694a1c194e40ed4e59453.htc": "73058322674517525749f5a6b1d965b05c03b025abdb8ea4506853f0dd7dca66",
+    "_data/a218eed82295b0f2836fce7e.json": "0cfe9c12d53ad00c88350386490204f7280dee648b069c88102a05a2af32f133",
+    "_data/a6f6fa69f9dffef7e40d2155.htc": "886de675ccbf920c2ac33813c66fd00cb3395777bd45cae2503d40099d0bbcbd",
+    "_data/b24fcdc9bb5ea4c9fd3a4c08.htc": "12626492c8b83102369370862bffffce76e4fc187f5f74f47106a93108827d8a",
+    "_data/c42c881659e7977c1e8e743f.htc": "7d25591f074f45ddea629f82aaf679e549b39ce48fbcac87d4bfc3c8613bc494",
+    "_data/dd2871204398bd83f9a826a9.htc": "8cc592ca52a8e42cf69cf0e664ae17ab7e8674d4087735d882fafb8a35ebacba",
+    "_data/ed96f37c56b6983b4fbd1a9b.htc": "f3a4f5e634d0c5c1f92814b5dd62eed6c0f04d595a15af149a227fe14aa58180",
+    "_data/efc79691667377b13de85bd9.rss": "5df6ea93781b5c393e64127e0b7b54f16081ad2c0887a75b71965b9b754e4261",
+    "_mirror/resources.js": "89eb4cd9eae91b980de1f980687a4ea1d95ef523cab25616ec2d34e7160e1c40",
     "_mirror/runtime.js": "4e6eb76f556ffa19aeb138868a3e8703fab0d7f9857902d445dc423a0f99bb4b",
     "_next/static/chunks/1255-b28ea36bf0cdbd65.js": "900415774488135acf73b4115f643e3c7e0ea6c8bf3eb6d18c52a23f01f2e861",
     "_next/static/chunks/1395-16a226fc3a08a79d.js": "a10488fabe3ff8798e7779fe6951120e0d49d00552a4e8ae5bfb77a1fa532d04",
@@ -3782,9 +3776,9 @@
     "about/phi.png": "95f60083354c06b8ea7723b48b524269deec4aeb9376bad7c089ad836c595fdb",
     "api/forum/me/account.json": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
     "api/v1/announcement.json": "ee429315ed443d36937676a0c2f23804cf11790b92dfc26b7d89f5fb263e85ce",
-    "api/v1/availability.json": "541b5873017932f9af878610e8a25885889900a6db5f4d213bb8f6159ca966c1",
+    "api/v1/availability.json": "c42d2ccea93364b9aa20d9465296e70f16889e7f45b5727f90ce32d2046b5fc6",
     "api/v1/discord/bot-invite.json": "2622ac02d7224ebe5032e51ad827ae4bcb98a2aba013134cdbdd95876b6c9ba9",
-    "api/v1/items.json": "ddcded8fcee17f61135c07494b5bba312d08d1b69a4097b2d333dfb772747df7",
+    "api/v1/items.json": "c76171011888a3525e9c4a5436d65990e1012d303e30a3f92ef488e3ac351b60",
     "api/v1/me.json": "3ad69aa74376902fc14fd549a4c9d96c8f38744aa7fffaf44529f5af25609774",
     "api/v1/reviews/images/0b8ae215da5c5ae716bf2f989c338a61d946c9c2483b7121b13250bc86b371b1.png": "0b8ae215da5c5ae716bf2f989c338a61d946c9c2483b7121b13250bc86b371b1",
     "api/v1/reviews/images/14dc2a403cfbcbb1cc8209be884ea01d6abcbb0cfc009bae8a1ea44ab5645244.png": "14dc2a403cfbcbb1cc8209be884ea01d6abcbb0cfc009bae8a1ea44ab5645244",
@@ -3804,12 +3798,12 @@
     "api/v1/reviews/images/d48383cc290a61523af7c01ed64a8d0e1468f258e66c608b714e0c2798b7cc31.png": "d48383cc290a61523af7c01ed64a8d0e1468f258e66c608b714e0c2798b7cc31",
     "api/v1/reviews/images/d823d9995021e228adb8b0290a256968066f5e163b5c6f239c1192105f5bbf1e.png": "d823d9995021e228adb8b0290a256968066f5e163b5c6f239c1192105f5bbf1e",
     "api/v1/reviews/images/f59c5c98d2590ae7094afc1de624894c16ee4eb2932dc77a5e47b6e0e4d05a80.png": "f59c5c98d2590ae7094afc1de624894c16ee4eb2932dc77a5e47b6e0e4d05a80",
-    "api/v1/shops.json": "d4838a3f6eb3fd8f8c9741ee63af894d5878ec48f2935cdf565483985adac499",
-    "api/v1/stats.json": "c08278462de46b2472e836d91948dc27e337d94c894527267dac45640b1c3b12",
-    "api/v1/stock/changes.json": "0e1e0ac16a4285bf89b7d4bbc8c8515ea68a38d1d21231528c1328b081f27388",
-    "api/v1/stock/current.json": "a3e7cdef3e6fe416b32de8d6b22adc90e0753cc993d1a7c6e5749be6eac94753",
-    "api/v1/uptime.json": "608a4e5f8b6eb8071ae1f0a5a726c6e05f270fb730bd851d504727d97d438883",
-    "api/v1/vendors/10/reviews.json": "367a7ae1e6ced4b58dbaf1a856d836234817b54769264f7a9834a9bedbbc4707",
+    "api/v1/shops.json": "cdc59e922ffb7ab191f6aec96fad3488d06ab285bf2833808601816f191cd17d",
+    "api/v1/stats.json": "6086f48e2e9729de8ca79e79b3e6bf7bf3c9674aeaeaa40a76ed9ce3f1dadf79",
+    "api/v1/stock/changes.json": "d87df37d422ece2d6e995a4160bfcb17daf96ff35b404142f14e3c5715a86c1c",
+    "api/v1/stock/current.json": "3e5d4d9ff6cdadb20ff935bac739e22cae3f041a1c71dda8470d5b1405810f06",
+    "api/v1/uptime.json": "30faba8663fd4ef38da452c5fded4d4e10e1f88476e0393547c5c7ed8fb5a8fb",
+    "api/v1/vendors/10/reviews.json": "9a8c456a7128806686e02cbbcc775aaa75fdddc8ce07abe8c1812fdfc6d4d533",
     "api/v1/vendors/11/reviews.json": "f6f13c9acc4b0a546296fead41bdd587af25553c1abfdf11747a7cc9eeffab0f",
     "api/v1/vendors/12/reviews.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "api/v1/vendors/13/reviews.json": "5a254ae6f7f9307e3523b5e06ba997af26196902d8a184319980f02d3af6b439",
@@ -3824,10 +3818,10 @@
     "api/v1/vendors/8/reviews.json": "f44a7f8c10a5ab183aaf6d762b60e758550033a5cf968fbba10e613cf71ae254",
     "api/v1/vendors/9/reviews.json": "42822a21cc0949bdb7ddc6dfc803a22b4370443162f6aaae05b8dc6d7ed0dd72",
     "api/v1/whats-new.json": "87754dd99ab5fe86ada4546694e9c698e86530bdcfbcb4d2613d5cfcdda35ae5",
-    "availability/index.html": "cd2bccdac09c156c9bbd5eda51e3d3be60002a768a75c4095977cfd2aa80275e",
+    "availability/index.html": "1d828b048995d1181a00810d22f11a30f0d74613e56cb3173f8f73fd499fda45",
     "calculator/index.html": "b4dfba9048a173749a6aa0e38f5daaa076826d68707965122296c571811d4eb9",
-    "canary/index.html": "7207c8093f5ee72459335889cdf9825ef652c81ee848c0ab93c0713cbe5a965d",
-    "cdn-cgi/l/email-protection.html": "30c969cb50645d235cc3b987b69154da42e26b1d1a63a3cb55b32b2b8ef4686f",
+    "canary/index.html": "1d28be210a03159e6d36b8a0e36e3b6a4cce618ad5db4d62d069147f3ea673b2",
+    "cdn-cgi/l/email-protection.html": "8b19cd154e6f0d948f7aec13a8b472d9bdca3dc4704a3d2a1522d8f2005dbfd9",
     "cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
     "christmas-bg.gif": "9955de99ebd79e0f3501af9c1148d66937e1862551fdc7bf07d8debd946bf484",
     "christmas-header-bg.gif": "4646c9cf4f3542fcc82797e535f6a257311775ca105a8eab92ae0419bd8986e1",
@@ -3835,9 +3829,8 @@
     "coins/eth.svg": "dad9829a6a7cc721620e206959ef05eb5de8261fe754fabb1ce92fc15c4aedef",
     "coins/ltc.svg": "825e37f8891e07338007dca440ec7d2a970bccdace79bdb1a51a532bc558cf01",
     "coins/xmr.svg": "43247980fd34754b0eb3849984e307d7ab9530c745ee0c3a9e9f744fe1fb29db",
-    "contact/index.html": "36df8bc4f6d9dac8b27a954b409840395ef334f7a8991a92223c981b40438ff1",
+    "contact/index.html": "f0da7544b7205770020bfa5529e3ae58f3f8b8d78c49215a2801310f545e191e",
     "counter/christmas/1.png": "9830b0964bb3710d2ed93215639408aa5f3d2d5123ee2921cd3c39c38b2de8c5",
-    "counter/christmas/8.png": "5ace48b3e705cbd12809d38bc68abb84f0b5b348c96845f1206d426f92bd8ba6",
     "counter/christmas/9.png": "972a0764157b50914bfc78a5993bc6a28891efa26eb28d36f846f228426eb197",
     "counter/crimson/0.png": "ee752017554bb11cb4b9450c879bc717a63f50536815d7bf5b189d9ce22368ff",
     "counter/crimson/1.png": "bebe05afde02df32b0d64904a8f483371060d403fbbf42f402c1091cba71eba6",
@@ -3922,9 +3915,9 @@
     "diyhrt.png": "347e58ce4b7d4f09d7c137b36addf832a566476654f0868a6b21c5aa0e411484",
     "donate/index.html": "4ee838505cab933277102ba02f0679ef7566e023736015763edbf7fd5ae52a6c",
     "faq/index.html": "a5059a1821dd1f1ce7ab25088778cd95177bae9138f2f9cb3231e89eff07dbcb",
-    "forum/_data/7984eb4b72b0513a90abfa6c.htc": "2716ff288bb09ba5d2f3ad5951870fc5da2ec96d90d5c591d9bbc585595ae326",
-    "forum/_data/bae19c0a77c80851eee6b8f6.htc": "01a1b8f622c3e7b765b2cde8ea6a1a12b0a13167301d1aa13c0f56609011a12d",
-    "forum/_data/bc7bcaee918ddaf230108b1a.html": "c696534d3c37e8308055136ec89ad291c57d101e0d8eb78cedd15bbc0e7540a1",
+    "forum/_data/7984eb4b72b0513a90abfa6c.htc": "e4df9a3db8ee22f7f0c56c49079d9d4e33d94adc87dd9496a05ac0da4c6ca9a8",
+    "forum/_data/bae19c0a77c80851eee6b8f6.htc": "363978efd1dfac647079d6e959d90beca09c8dab18187b52045cb99b16446530",
+    "forum/_data/bc7bcaee918ddaf230108b1a.html": "0b955efe5a9091eedc20eff3e04b6375ab2de42d08b880da51027a3f3037d3b2",
     "forum/_next/static/chunks/1255-b28ea36bf0cdbd65.js": "900415774488135acf73b4115f643e3c7e0ea6c8bf3eb6d18c52a23f01f2e861",
     "forum/_next/static/chunks/1395-16a226fc3a08a79d.js": "a10488fabe3ff8798e7779fe6951120e0d49d00552a4e8ae5bfb77a1fa532d04",
     "forum/_next/static/chunks/2619-3c9e02e22d10480a.js": "7fe044bde88179fcddab68e119ff3f40e55f3a0ecd8cec7fc420b14c9f350f9b",
@@ -3953,13 +3946,13 @@
     "forum/e2ee/e2ee-core.js": "0b3a50a726ed832e6d2b7aa726769f81083b66c998a77d09b195c9a8f7c7a484",
     "forum/index.html": "2321a8ae7a6c3d5f2d36f12d5f5082a6720d4a565c9f9045943e364657769380",
     "forum/messages/index.html": "6f871e2d6532a631d9915099a6b056c7246c6113fbdaa65db1f4950c8b84e610",
-    "forum/messages/verify/index.html": "c285f8a8be8470a5017a8ad2ea639685fb8fc73c288493ec03e5f97c0fde8099",
+    "forum/messages/verify/index.html": "9cc04c9f8499fd2e858a4d8af772e3a54777ba7768554dd433029e489445144e",
     "green-bg.gif": "84410296eae7f1245537a07693e20ab076baefb46576c25854c164146153b9d3",
     "green-header-bg.gif": "852396e204f1411cfefe373f3300636fb5e9a305fd8abbb4ab53bd77aa89e806",
     "header-bg.gif": "0219f68f90be5ff87e988737d5dbea7b3808f4e1e3c8ca11979e1f4734a45607",
     "i2p/index.html": "8f80b5495c94540aaa7fa7cf42d4591d675087171b53da93270b0774cd42b782",
-    "index.html": "377c9244adff25938ba5e6ecac55544357d4baa4b24bbbe8ddc4fbd6ed81cadb",
-    "login.html": "33966c771a4c383935e526bfada8030d36e4c73c37ca6f763cf5122e7fff7bd0",
+    "index.html": "d8dc0ea1b420d34557b3302a50a7b4bfb33b76ba9c2cc29348eb3736792307bc",
+    "login.html": "dde2991042cf8542aaee69c53025eefb53f6950a11c42cc27c72e7215863fa44",
     "logo-christmas.png": "137a81cfffed392f757aa28b25b69b43915eb386eed8aaf24a71d9999d5b020c",
     "mascot/christmas.png": "b924b9abc53e19f1a728b7ec23dc3d6158b48ed486dcf099741249e702a56bdc",
     "mascot/crimson.png": "62dec1c3509ddb2133a5c115e6f80da46777b308c723a89385faf37f347a4b0d",
@@ -3977,13 +3970,13 @@
     "paper-snow-header-bg.gif": "c8b4612436c7645ea62cca0efd280b4f08e0025b719a376e57ff9fc14a6cbabd",
     "privacy/index.html": "b9599f3a51c39186dab6da1d720c271be1cff1e6f0c9283aa926a18a12c16001",
     "resources/index.html": "1e33eaac64be5ba984be924953c52fd4ad99a852481c6b218691bb0225e45ec2",
-    "reviews/index.html": "c45abcee78d1a8ce2ec8c167a2f32ca212e2c0ff7657870795de57ba81ab5aaf",
+    "reviews/index.html": "8a323237026bbc23d96ffb2cb7c9eb6e285092973f202295a3a9df3c9d2f7adb",
     "robots.txt": "c166c3ab7c4e75add4daccefb1bad9d8c371f066718e8d07694c6dbc42ff1f7c",
     "sakura-bg.gif": "a644612961741b0b783db803d5f6162b4ea6416983468e91a18c0b6c060e3c3e",
-    "settings/index.html": "7f34dea0dfae135d4003709ec1440d3323886bc31dc64e992cccbafaa5bf740e",
+    "settings/index.html": "87b8dcae5959d392d385fde8072f9221b4fa19d4f50386dbb86b446d26f77576",
     "site-bg.gif": "3c018b3770f70bdaca75f12dc9ce30c4966d0bedc08db18cb934736ff463549c",
     "start/index.html": "879d9b7c36bd879df5e57ef6d2f753d2abfe6e10e0f1b8807dd9de6f047e5d3f",
-    "stats/index.html": "0257b2fd0853428c384474d31bda9325d8bce2d0c16fcc95e1d0d3f8f6ead8ce",
+    "stats/index.html": "24a620add94fcaf1693e6ac6183abfb62a9a7bacf6c54eef38e457ed30265ed0",
     "summer-bg.gif": "e9c62a53f0dd82d7184d2dc9c2f3078d58d4fe79ef53f825e716f8b9b01a00c1",
     "summer-header-bg.gif": "5847e210b4f2327f8badbe1fcc81090db6b7fa7b6412d1b893fc1b12072af847",
     "terms/index.html": "8b062fd314a879d25ab7f8601feb771a960ac81063ff04d38a7c84aa82b46e67",
@@ -3991,8 +3984,8 @@
     "track/index.html": "ceb737cf6d07783419f455738e92bc7ba67bda978ca06a9bc9bbb505adaa8d3a",
     "turquoise-bg.gif": "c8f426b83cf6785e18af1acd68810c2c7db7c62884ec646afcec3331f7143b25",
     "turquoise-header-bg.gif": "c0c6fd490986e63e048d2494c98853adfbe6630fefdee4087b6729248f8e6388",
-    "uptime/index.html": "2635ad8a9cade49a5bdddf3b355da6210bd04cfc47dadbb498373af5eb0258ee",
-    "vendors/index.html": "800a69b9d612634845a75831c7008e5474f66950908cbb1f0d1c6be03d1b44b8",
+    "uptime/index.html": "6305a6d091ed4885b12b34cfea1497a4a1b92e482955c803dad6bed7bc120af2",
+    "vendors/index.html": "efd28b5c6993643fae335dd0389b3b81537da47a9010e82e1bb087209e37559e",
     "verified/index.html": "3b2eba238bd79197d53f6d23327fdb0b452fec1ee800f68da8f19db0ed230200",
     "whats-new/index.html": "c619e14a6862203748104acdda893127afd6fde9380994148f48211a43aa502c"
   }

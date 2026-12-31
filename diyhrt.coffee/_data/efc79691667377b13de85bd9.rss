@@ -6,31 +6,55 @@
     <description>restocks and sellouts from the diy hrt vendors diyhrt.coffee watches</description>
     <language>en</language>
     <ttl>5</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:00:28 +0000</lastBuildDate>
     <atom:link href="https://diyhrt.coffee/api/v1/feed/stock.rss" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>back in stock: Estradiol Enanthate MCT (5mL 40mg/mL) · Proletalabs (EU)</title>
+      <link>https://www.proletahrt.com</link>
+      <description>Estradiol Enanthate MCT (5mL 40mg/mL) at Proletalabs, ships to EU. €30.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-52513918</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:28 +0000</pubDate>
+      <category>Proletalabs</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Enanthate MCT (10mL 40mg/mL) · Proletalabs (EU)</title>
+      <link>https://www.proletahrt.com</link>
+      <description>Estradiol Enanthate MCT (10mL 40mg/mL) at Proletalabs, ships to EU. €50.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-52513862</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:13 +0000</pubDate>
+      <category>Proletalabs</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Undecylate (MCT) · Astrovials (EU)</title>
+      <link>https://astrovials.com</link>
+      <description>Estradiol Undecylate (MCT) at Astrovials, ships to EU. €100.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-52422143</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:22 +0000</pubDate>
+      <category>Astrovials</category>
+    </item>
+    <item>
+      <title>back in stock: Estradiol Enanthate 40mg/mL · Calyx Labs (CA)</title>
+      <link>https://calyxlabs.cc/</link>
+      <description>Estradiol Enanthate 40mg/mL at Calyx Labs, ships to CA. CA$95.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-52330487</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:54 +0000</pubDate>
+      <category>Calyx Labs</category>
+    </item>
     <item>
       <title>back in stock: Estradiol Valerate 40mg/mL · Calyx Labs (CA)</title>
       <link>https://calyxlabs.cc/</link>
       <description>Estradiol Valerate 40mg/mL at Calyx Labs, ships to CA. CA$95.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-49416347</guid>
-      <pubDate>Thu, 24 Dec 2026 15:28:09 +0000</pubDate>
+      <guid isPermaLink="false">diyhrt-stock-52330410</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:39 +0000</pubDate>
       <category>Calyx Labs</category>
     </item>
     <item>
-      <title>back in stock: Estradiol Enanthate (10 mL × 40 mg/mL) · Symphony Labs (INTL)</title>
-      <link>https://symphonylabs.cc</link>
-      <description>Estradiol Enanthate (10 mL × 40 mg/mL) at Symphony Labs, ships to INTL. €50.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-49051132</guid>
-      <pubDate>Wed, 23 Dec 2026 19:31:52 +0000</pubDate>
-      <category>Symphony Labs</category>
-    </item>
-    <item>
-      <title>back in stock: Estradiol Enanthate (10 mL × 40 mg/mL) · Symphony Labs (US)</title>
-      <link>https://symphonylabs.cc</link>
-      <description>Estradiol Enanthate (10 mL × 40 mg/mL) at Symphony Labs, ships to US. $60.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-49051129</guid>
-      <pubDate>Wed, 23 Dec 2026 19:31:52 +0000</pubDate>
-      <category>Symphony Labs</category>
+      <title>back in stock: Estradiol Undecylate 40mg/mL · Calyx Labs (CA)</title>
+      <link>https://calyxlabs.cc/</link>
+      <description>Estradiol Undecylate 40mg/mL at Calyx Labs, ships to CA. CA$125.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-52330409</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:39 +0000</pubDate>
+      <category>Calyx Labs</category>
     </item>
     <item>
       <title>back in stock: Estradiol Enanthate 10mL 40mg/mL in MCT · PawSnax (US)</title>
@@ -39,30 +63,6 @@
       <guid isPermaLink="false">diyhrt-stock-48616443</guid>
       <pubDate>Tue, 22 Dec 2026 19:48:38 +0000</pubDate>
       <category>PawSnax</category>
-    </item>
-    <item>
-      <title>back in stock: Estradiol Valerate · Halcyon (INTL)</title>
-      <link>https://halcyon.diy/</link>
-      <description>Estradiol Valerate at Halcyon, ships to INTL. CA$85.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-48331338</guid>
-      <pubDate>Tue, 22 Dec 2026 04:17:42 +0000</pubDate>
-      <category>Halcyon</category>
-    </item>
-    <item>
-      <title>back in stock: Estradiol Enanthate 40mg/mL · Calyx Labs (CA)</title>
-      <link>https://calyxlabs.cc/</link>
-      <description>Estradiol Enanthate 40mg/mL at Calyx Labs, ships to CA. CA$95.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-47276559</guid>
-      <pubDate>Sat, 19 Dec 2026 20:03:54 +0000</pubDate>
-      <category>Calyx Labs</category>
-    </item>
-    <item>
-      <title>back in stock: Estradiol Undecylate 40mg/mL · Calyx Labs (CA)</title>
-      <link>https://calyxlabs.cc/</link>
-      <description>Estradiol Undecylate 40mg/mL at Calyx Labs, ships to CA. CA$125.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-46586617</guid>
-      <pubDate>Fri, 18 Dec 2026 07:00:39 +0000</pubDate>
-      <category>Calyx Labs</category>
     </item>
     <item>
       <title>back in stock: Estradiol Cypionate · Hera (US)</title>
@@ -89,18 +89,18 @@
       <category>Halcyon</category>
     </item>
     <item>
-      <title>back in stock: Progesterone Transdermal Spray 30mg/mL 120mL · PawSnax (US)</title>
-      <link>https://pawsnax.cc/shop/</link>
-      <description>Progesterone Transdermal Spray 30mg/mL 120mL at PawSnax, ships to US. $70.00.</description>
-      <guid isPermaLink="false">diyhrt-stock-42246130</guid>
-      <pubDate>Tue, 08 Dec 2026 04:11:21 +0000</pubDate>
-      <category>PawSnax</category>
-    </item>
-    <item>
       <title>back in stock: Estradiol Transdermal Spray 7mg/mL 120mL · PawSnax (US)</title>
       <link>https://pawsnax.cc/shop/</link>
       <description>Estradiol Transdermal Spray 7mg/mL 120mL at PawSnax, ships to US. $65.00.</description>
       <guid isPermaLink="false">diyhrt-stock-42246128</guid>
+      <pubDate>Tue, 08 Dec 2026 04:11:21 +0000</pubDate>
+      <category>PawSnax</category>
+    </item>
+    <item>
+      <title>back in stock: Progesterone Transdermal Spray 30mg/mL 120mL · PawSnax (US)</title>
+      <link>https://pawsnax.cc/shop/</link>
+      <description>Progesterone Transdermal Spray 30mg/mL 120mL at PawSnax, ships to US. $70.00.</description>
+      <guid isPermaLink="false">diyhrt-stock-42246130</guid>
       <pubDate>Tue, 08 Dec 2026 04:11:21 +0000</pubDate>
       <category>PawSnax</category>
     </item>
